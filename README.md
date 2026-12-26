@@ -2,6 +2,8 @@
 
 Popular color schemes for [Kagi](https://kagi.com) Search and Assistant, in light and dark. This is an unofficial community project.
 
+![Kagi Search and Assistant in Catppuccin, Everforest and Gruvbox, each half light and half dark](assets/preview.webp)
+
 | Scheme                                                 | Light              | Dark                     |
 | ------------------------------------------------------ | ------------------ | ------------------------ |
 | [Catppuccin](https://github.com/catppuccin/catppuccin) | Latte              | Frappé, Macchiato, Mocha |
