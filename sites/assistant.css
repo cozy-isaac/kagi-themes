@@ -121,6 +121,11 @@
   color: var(--scheme-text);
 }
 
+/* Links in messages. :where() lets citations and link buttons keep their own colors. */
+.assistant-prose a:where(:not(sup > a, [class])) {
+  color: var(--scheme-link);
+}
+
 /* Citation numbers: neutral behind the accent color */
 .assistant-prose sup > a {
   background: var(--scheme-surface-2);
