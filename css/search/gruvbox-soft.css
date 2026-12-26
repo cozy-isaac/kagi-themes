@@ -1,0 +1,355 @@
+/* Gruvbox for Kagi Search: Light Soft and Dark Soft
+ * https://github.com/cozy-isaac/kagi-themes
+ * Colors: https://github.com/morhetz/gruvbox (MIT)
+ */
+
+:root {
+  --scheme-bg: #f2e5bc;
+  --scheme-surface-1: #ebdbb2;
+  --scheme-surface-2: #d5c4a1;
+  --scheme-surface-3: #d5c4a1;
+  --scheme-surface-4: #bdae93;
+  --scheme-faint: #a89984;
+  --scheme-muted: #928374;
+  --scheme-subtle: #7c6f64;
+  --scheme-text: #3c3836;
+  --scheme-accent: #b57614;
+  --scheme-link: #076678;
+  --scheme-visited: #8f3f71;
+  --scheme-red: #9d0006;
+  --scheme-orange: #af3a03;
+  --scheme-yellow: #b57614;
+  --scheme-green: #79740e;
+  --scheme-aqua: #427b58;
+  --scheme-blue: #076678;
+  --scheme-purple: #8f3f71;
+}
+
+:root:is(.theme_dark, .theme_moon_dark) {
+  --scheme-bg: #32302f;
+  --scheme-surface-1: #3c3836;
+  --scheme-surface-2: #504945;
+  --scheme-surface-3: #504945;
+  --scheme-surface-4: #665c54;
+  --scheme-faint: #7c6f64;
+  --scheme-muted: #928374;
+  --scheme-subtle: #a89984;
+  --scheme-text: #ebdbb2;
+  --scheme-accent: #fabd2f;
+  --scheme-link: #83a598;
+  --scheme-visited: #d3869b;
+  --scheme-red: #fb4934;
+  --scheme-orange: #fe8019;
+  --scheme-yellow: #fabd2f;
+  --scheme-green: #b8bb26;
+  --scheme-aqua: #8ec07c;
+  --scheme-blue: #83a598;
+  --scheme-purple: #d3869b;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:is(.theme_dark_conditional, .theme_moon_dark_conditional) {
+    --scheme-bg: #32302f;
+    --scheme-surface-1: #3c3836;
+    --scheme-surface-2: #504945;
+    --scheme-surface-3: #504945;
+    --scheme-surface-4: #665c54;
+    --scheme-faint: #7c6f64;
+    --scheme-muted: #928374;
+    --scheme-subtle: #a89984;
+    --scheme-text: #ebdbb2;
+    --scheme-accent: #fabd2f;
+    --scheme-link: #83a598;
+    --scheme-visited: #d3869b;
+    --scheme-red: #fb4934;
+    --scheme-orange: #fe8019;
+    --scheme-yellow: #fabd2f;
+    --scheme-green: #b8bb26;
+    --scheme-aqua: #8ec07c;
+    --scheme-blue: #83a598;
+    --scheme-purple: #d3869b;
+  }
+}
+
+/* Kagi's theme variables. The doubled :root makes these win over Kagi's own theme classes. */
+:root:root {
+  --app-bg: var(--scheme-bg);
+  --app-frame-bg: var(--scheme-bg);
+  --landing-bg: var(--scheme-bg);
+  --bottom-bar-bg: var(--scheme-surface-1);
+  --secondary: var(--scheme-bg);
+  --modal-bg: var(--scheme-surface-1);
+  --modal-bg-secondary: var(--scheme-surface-2);
+
+  /* Kagi's neutral shades, from backgrounds to text */
+  --primary-25: var(--scheme-surface-1);
+  --primary-50: var(--scheme-surface-1);
+  --primary-70: var(--scheme-surface-2);
+  --primary-100: var(--scheme-surface-3);
+  --primary-200: var(--scheme-surface-4);
+  --primary-300: var(--scheme-faint);
+  --primary-400: var(--scheme-muted);
+  --primary-500: var(--scheme-muted);
+  --primary-600: var(--scheme-subtle);
+  --primary-700: var(--scheme-text);
+  --primary-800: var(--scheme-text);
+  --primary-850: var(--scheme-text);
+  --primary-900: var(--scheme-text);
+  --primary-950: var(--scheme-text);
+  --primary: var(--scheme-text);
+  --app-text: var(--scheme-text);
+  --app-logo: var(--scheme-text);
+
+  /* Links */
+  --link: var(--scheme-link);
+  --inverted-link: var(--scheme-link);
+  --primary-hover: var(--scheme-link);
+  --primary-hover-hover: var(--scheme-link);
+  --primary-visited: var(--scheme-visited);
+
+  /* Kagi's purples: the light one only tints backgrounds, so it stays neutral */
+  --purple-300: var(--scheme-subtle);
+  --purple-400: var(--scheme-accent);
+  --purple-500: var(--scheme-purple);
+  --purple-600: var(--scheme-accent);
+  --purple-800: var(--scheme-visited);
+  --purple-900: var(--scheme-accent);
+
+  /* Status colors */
+  --yellow: var(--scheme-yellow);
+  --kagi-highlight: var(--scheme-accent);
+  --warning: var(--scheme-orange);
+  --info: var(--scheme-blue);
+  --danger: var(--scheme-red);
+  --color-danger: var(--scheme-red);
+  --success: var(--scheme-green);
+  --accent-info: var(--scheme-blue);
+  --accent-success: var(--scheme-green);
+  --accent-alert: var(--scheme-red);
+  --blue: var(--scheme-blue);
+  --blue-300: var(--scheme-surface-4);
+  --blue-600: var(--scheme-blue);
+  --red-300: var(--scheme-red);
+  --red-600: var(--scheme-red);
+  --red-800: var(--scheme-red);
+
+  /* Search box, buttons and controls */
+  --input-bg: var(--scheme-surface-1);
+  --color-search-input: var(--scheme-surface-1);
+  --color-search-input-border: var(--scheme-surface-4);
+  --hover-bg: color-mix(in srgb, var(--scheme-text) 8%, transparent);
+  --focus-outline: 3px solid var(--scheme-accent);
+  --quick-search-bg: var(--scheme-accent);
+  --quick-search-icon: var(--scheme-bg);
+  --btn-primary-bg: var(--scheme-accent);
+  --btn-primary-color: var(--scheme-bg);
+  --checkbox-bg: var(--scheme-accent);
+  --checkbox-check: var(--scheme-bg);
+  --k-tooltip-bg: var(--scheme-text);
+  --k-tooltip-text: var(--scheme-bg);
+  --team-badge-bg: var(--scheme-accent);
+  --team-badge-text: var(--scheme-bg);
+
+  /* Results */
+  --search-result-title: var(--scheme-link);
+  --search-result-title-hover: var(--scheme-aqua);
+  --search-result-url-link: var(--scheme-subtle);
+  --search-result-content-text: var(--scheme-text);
+  --search-result-date-bg: var(--scheme-surface-2);
+  --search-result-date-new-bg: var(--scheme-surface-3);
+  --search-result-date-new: var(--scheme-text);
+  --result-item-title-border: var(--scheme-surface-4);
+  --result-item-title-border_hover: var(--scheme-aqua);
+  --result-item-title-visited-border: var(--scheme-surface-4);
+  --result-item-highlight: var(--scheme-accent);
+
+  /* Site ranking and the site info popup */
+  --domain-rank-icon-color-ban: var(--scheme-faint);
+  --domain-rank-icon-color-lower: var(--scheme-faint);
+  --domain-rank-icon-color-normal: var(--scheme-faint);
+  --domain-rank-icon-color-higher: var(--scheme-faint);
+  --domain-rank-icon-color-boosted: var(--scheme-faint);
+  --domain-rank-icon-color-trackers: var(--scheme-orange);
+  --domain-rank-icon-color-trackers-hover: var(--scheme-red);
+  --domain-rank-icon-color-scam: var(--scheme-orange);
+  --domain-rank-icon-color-scam-hover: var(--scheme-red);
+  --ranked-box-connection-insecure: var(--scheme-red);
+  --ranked-box-tracker-desc-danger: var(--scheme-red);
+  --ranked-box-tracker-desc-clear: var(--scheme-green);
+
+  /* Widgets */
+  --inline-header-title: var(--scheme-text);
+  --inline-widget-bg: var(--scheme-surface-1);
+  --inline-widget-hover-bg: var(--scheme-surface-2);
+  --inline-header-border: var(--scheme-surface-4);
+  --inline-domain-tag-bg: var(--scheme-surface-2);
+  --video-item-bg: var(--scheme-surface-1);
+  --widget-progress_bar: var(--scheme-accent);
+  --translate-fc_icon: var(--scheme-subtle);
+  --rating-star_background: var(--scheme-surface-3);
+  --m_sri_gap_color: var(--scheme-surface-1);
+  --gradient-base: var(--scheme-surface-1);
+  --gradient-overlay: none;
+  --gradient-strong: var(--scheme-surface-1);
+
+  /* The line under the current tab: All, Images, Videos, News, Podcasts, Maps */
+  --nav_n_se_line: var(--scheme-yellow);
+  --nav_n_im_line: var(--scheme-blue);
+  --nav_n_vi_line: var(--scheme-red);
+  --nav_n_ne_line: var(--scheme-purple);
+  --nav_n_po_line: var(--scheme-aqua);
+  --nav_n_ma_line: var(--scheme-green);
+
+  /* Code */
+  --code-bg: var(--scheme-surface-1);
+  --code-border: var(--scheme-surface-3);
+  --code-k: var(--scheme-red);
+  --code-s: var(--scheme-yellow);
+  --code-cm-c1: var(--scheme-muted);
+  --code-n: var(--scheme-text);
+  --code-p: var(--scheme-text);
+}
+
+/* Code highlighting, by Pygments token */
+:root:root .codehilite {
+  --ch-hill: var(--scheme-surface-3);
+  --ch-hll: var(--scheme-surface-3);
+  --ch-c: var(--scheme-muted);
+  --ch-ch: var(--scheme-muted);
+  --ch-cm: var(--scheme-muted);
+  --ch-cpf: var(--scheme-muted);
+  --ch-c1: var(--scheme-muted);
+  --ch-cs: var(--scheme-muted);
+  --ch-sd: var(--scheme-muted);
+  --ch-go: var(--scheme-muted);
+  --ch-w: var(--scheme-muted);
+  --ch-k: var(--scheme-red);
+  --ch-kc: var(--scheme-red);
+  --ch-kd: var(--scheme-red);
+  --ch-kn: var(--scheme-red);
+  --ch-kp: var(--scheme-red);
+  --ch-kr: var(--scheme-red);
+  --ch-nt: var(--scheme-red);
+  --ch-ow: var(--scheme-red);
+  --ch-err: var(--scheme-red);
+  --ch-err-b: var(--scheme-red);
+  --ch-gr: var(--scheme-red);
+  --ch-gd: var(--scheme-red);
+  --ch-gt: var(--scheme-red);
+  --ch-kt: var(--scheme-yellow);
+  --ch-nc: var(--scheme-yellow);
+  --ch-nn: var(--scheme-yellow);
+  --ch-no: var(--scheme-yellow);
+  --ch-gu: var(--scheme-yellow);
+  --ch-o: var(--scheme-orange);
+  --ch-p: var(--scheme-orange);
+  --ch-cp: var(--scheme-orange);
+  --ch-nl: var(--scheme-orange);
+  --ch-esc: var(--scheme-orange);
+  --ch-se: var(--scheme-orange);
+  --ch-si: var(--scheme-orange);
+  --ch-ni: var(--scheme-orange);
+  --ch-s: var(--scheme-green);
+  --ch-sa: var(--scheme-green);
+  --ch-sb: var(--scheme-green);
+  --ch-sc: var(--scheme-green);
+  --ch-dl: var(--scheme-green);
+  --ch-s2: var(--scheme-green);
+  --ch-sh: var(--scheme-green);
+  --ch-sx: var(--scheme-green);
+  --ch-s1: var(--scheme-green);
+  --ch-ss: var(--scheme-green);
+  --ch-nf: var(--scheme-green);
+  --ch-fm: var(--scheme-green);
+  --ch-gi: var(--scheme-green);
+  --ch-gh: var(--scheme-green);
+  --ch-na: var(--scheme-aqua);
+  --ch-nd: var(--scheme-aqua);
+  --ch-bp: var(--scheme-aqua);
+  --ch-sr: var(--scheme-aqua);
+  --ch-m: var(--scheme-purple);
+  --ch-mb: var(--scheme-purple);
+  --ch-mf: var(--scheme-purple);
+  --ch-mh: var(--scheme-purple);
+  --ch-mi: var(--scheme-purple);
+  --ch-mo: var(--scheme-purple);
+  --ch-il: var(--scheme-purple);
+  --ch-ld: var(--scheme-purple);
+  --ch-l: var(--scheme-purple);
+  --ch-nb: var(--scheme-blue);
+  --ch-nv: var(--scheme-blue);
+  --ch-vc: var(--scheme-blue);
+  --ch-vg: var(--scheme-blue);
+  --ch-vi: var(--scheme-blue);
+  --ch-vm: var(--scheme-blue);
+  --ch-ne: var(--scheme-blue);
+  --ch-g: var(--scheme-text);
+  --ch-ge: var(--scheme-text);
+  --ch-gs: var(--scheme-text);
+  --ch-gp: var(--scheme-text);
+  --ch-n: var(--scheme-text);
+  --ch-nx: var(--scheme-text);
+  --ch-py: var(--scheme-text);
+  --ch-x: var(--scheme-text);
+}
+
+::selection {
+  color: var(--scheme-bg);
+  background-color: var(--scheme-accent);
+}
+
+/* Colors Kagi sets without a variable */
+.k_ui_toggle_switch input:checked ~ .k_ui_toggle_switch_bar::after {
+  background-color: var(--scheme-bg);
+}
+
+.btn.--purple-900,
+.btn.--danger,
+.btn.--yellow {
+  color: var(--scheme-bg);
+}
+
+.__sri_more_menu .more-menu-subscribe {
+  color: var(--scheme-text);
+  background-color: var(--scheme-surface-3);
+}
+
+/* The keyboard shortcuts window is always dark in Kagi's own themes */
+.k-ui-modal.__dark {
+  color: var(--scheme-text);
+  background-color: var(--scheme-surface-1);
+}
+
+#help_modal a {
+  color: var(--scheme-link);
+}
+
+.k_ui_toast_header i,
+.k_ui_toast_header i.alert {
+  color: var(--scheme-orange);
+}
+
+.k_ui_toast_header i.success {
+  color: var(--scheme-green);
+}
+
+#amenities_widget .open {
+  color: var(--scheme-green);
+}
+
+#amenities_widget .closed {
+  color: var(--scheme-red);
+}
+
+#amenities_widget .amenities_stars,
+#inline_map .inline_map_stars {
+  color: var(--scheme-yellow);
+}
+
+.__sri-rating-stars::before {
+  background-image: linear-gradient(
+    90deg,
+    var(--scheme-yellow) var(--percent),
+    var(--rating-star_background) var(--percent)
+  );
+}

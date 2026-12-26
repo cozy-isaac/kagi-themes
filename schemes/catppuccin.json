@@ -1,0 +1,122 @@
+{
+  "name": "Catppuccin",
+  "source": "https://github.com/catppuccin/palette",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2021 Catppuccin",
+  "pairs": {
+    "frappe": {
+      "light": "latte",
+      "dark": "frappe"
+    },
+    "macchiato": {
+      "light": "latte",
+      "dark": "macchiato"
+    },
+    "mocha": {
+      "light": "latte",
+      "dark": "mocha"
+    }
+  },
+  "variants": {
+    "latte": {
+      "name": "Latte",
+      "mode": "light",
+      "colors": {
+        "bg": "#eff1f5",
+        "surface-1": "#e6e9ef",
+        "surface-2": "#dce0e8",
+        "surface-3": "#ccd0da",
+        "surface-4": "#bcc0cc",
+        "faint": "#9ca0b0",
+        "muted": "#8c8fa1",
+        "subtle": "#6c6f85",
+        "text": "#4c4f69",
+        "accent": "#8839ef",
+        "link": "#1e66f5",
+        "visited": "#8839ef",
+        "red": "#d20f39",
+        "orange": "#fe640b",
+        "yellow": "#df8e1d",
+        "green": "#40a02b",
+        "aqua": "#179299",
+        "blue": "#1e66f5",
+        "purple": "#8839ef"
+      }
+    },
+    "frappe": {
+      "name": "Frappé",
+      "mode": "dark",
+      "colors": {
+        "bg": "#303446",
+        "surface-1": "#414559",
+        "surface-2": "#51576d",
+        "surface-3": "#51576d",
+        "surface-4": "#626880",
+        "faint": "#737994",
+        "muted": "#838ba7",
+        "subtle": "#a5adce",
+        "text": "#c6d0f5",
+        "accent": "#ca9ee6",
+        "link": "#8caaee",
+        "visited": "#ca9ee6",
+        "red": "#e78284",
+        "orange": "#ef9f76",
+        "yellow": "#e5c890",
+        "green": "#a6d189",
+        "aqua": "#81c8be",
+        "blue": "#8caaee",
+        "purple": "#ca9ee6"
+      }
+    },
+    "macchiato": {
+      "name": "Macchiato",
+      "mode": "dark",
+      "colors": {
+        "bg": "#24273a",
+        "surface-1": "#363a4f",
+        "surface-2": "#494d64",
+        "surface-3": "#494d64",
+        "surface-4": "#5b6078",
+        "faint": "#6e738d",
+        "muted": "#8087a2",
+        "subtle": "#a5adcb",
+        "text": "#cad3f5",
+        "accent": "#c6a0f6",
+        "link": "#8aadf4",
+        "visited": "#c6a0f6",
+        "red": "#ed8796",
+        "orange": "#f5a97f",
+        "yellow": "#eed49f",
+        "green": "#a6da95",
+        "aqua": "#8bd5ca",
+        "blue": "#8aadf4",
+        "purple": "#c6a0f6"
+      }
+    },
+    "mocha": {
+      "name": "Mocha",
+      "mode": "dark",
+      "colors": {
+        "bg": "#1e1e2e",
+        "surface-1": "#313244",
+        "surface-2": "#45475a",
+        "surface-3": "#45475a",
+        "surface-4": "#585b70",
+        "faint": "#6c7086",
+        "muted": "#7f849c",
+        "subtle": "#a6adc8",
+        "text": "#cdd6f4",
+        "accent": "#cba6f7",
+        "link": "#89b4fa",
+        "visited": "#cba6f7",
+        "red": "#f38ba8",
+        "orange": "#fab387",
+        "yellow": "#f9e2af",
+        "green": "#a6e3a1",
+        "aqua": "#94e2d5",
+        "blue": "#89b4fa",
+        "purple": "#cba6f7"
+      }
+    }
+  }
+}

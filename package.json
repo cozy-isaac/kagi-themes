@@ -1,0 +1,15 @@
+{
+  "name": "kagi-themes",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check"
+  },
+  "devDependencies": {
+    "less": "^4.9.1",
+    "prettier": "^3.10.3",
+    "usercss-meta": "^0.12.0"
+  }
+}

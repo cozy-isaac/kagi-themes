@@ -1,0 +1,8 @@
+node_modules/
+dist/
+
+# Saved pages can contain account details
+*.html
+*.htm
+*.mhtml
+*_files/

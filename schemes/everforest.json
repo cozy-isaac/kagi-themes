@@ -1,0 +1,172 @@
+{
+  "name": "Everforest",
+  "source": "https://github.com/sainnhe/everforest",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2019 sainnhe",
+  "pairs": {
+    "soft": {
+      "light": "light-soft",
+      "dark": "dark-soft"
+    },
+    "medium": {
+      "light": "light-medium",
+      "dark": "dark-medium"
+    },
+    "hard": {
+      "light": "light-hard",
+      "dark": "dark-hard"
+    }
+  },
+  "variants": {
+    "light-soft": {
+      "name": "Light Soft",
+      "mode": "light",
+      "colors": {
+        "bg": "#f3ead3",
+        "surface-1": "#eae4ca",
+        "surface-2": "#e5dfc5",
+        "surface-3": "#ddd8be",
+        "surface-4": "#d8d3ba",
+        "faint": "#a6b0a0",
+        "muted": "#939f91",
+        "subtle": "#829181",
+        "text": "#5c6a72",
+        "accent": "#8da101",
+        "link": "#8da101",
+        "visited": "#df69ba",
+        "red": "#f85552",
+        "orange": "#f57d26",
+        "yellow": "#dfa000",
+        "green": "#8da101",
+        "aqua": "#35a77c",
+        "blue": "#3a94c5",
+        "purple": "#df69ba"
+      }
+    },
+    "light-medium": {
+      "name": "Light Medium",
+      "mode": "light",
+      "colors": {
+        "bg": "#fdf6e3",
+        "surface-1": "#f4f0d9",
+        "surface-2": "#efebd4",
+        "surface-3": "#e6e2cc",
+        "surface-4": "#e0dcc7",
+        "faint": "#a6b0a0",
+        "muted": "#939f91",
+        "subtle": "#829181",
+        "text": "#5c6a72",
+        "accent": "#8da101",
+        "link": "#8da101",
+        "visited": "#df69ba",
+        "red": "#f85552",
+        "orange": "#f57d26",
+        "yellow": "#dfa000",
+        "green": "#8da101",
+        "aqua": "#35a77c",
+        "blue": "#3a94c5",
+        "purple": "#df69ba"
+      }
+    },
+    "light-hard": {
+      "name": "Light Hard",
+      "mode": "light",
+      "colors": {
+        "bg": "#fffbef",
+        "surface-1": "#f8f5e4",
+        "surface-2": "#f2efdf",
+        "surface-3": "#edeada",
+        "surface-4": "#e8e5d5",
+        "faint": "#a6b0a0",
+        "muted": "#939f91",
+        "subtle": "#829181",
+        "text": "#5c6a72",
+        "accent": "#8da101",
+        "link": "#8da101",
+        "visited": "#df69ba",
+        "red": "#f85552",
+        "orange": "#f57d26",
+        "yellow": "#dfa000",
+        "green": "#8da101",
+        "aqua": "#35a77c",
+        "blue": "#3a94c5",
+        "purple": "#df69ba"
+      }
+    },
+    "dark-soft": {
+      "name": "Dark Soft",
+      "mode": "dark",
+      "colors": {
+        "bg": "#333c43",
+        "surface-1": "#3a464c",
+        "surface-2": "#434f55",
+        "surface-3": "#4d5960",
+        "surface-4": "#555f66",
+        "faint": "#7a8478",
+        "muted": "#859289",
+        "subtle": "#9da9a0",
+        "text": "#d3c6aa",
+        "accent": "#a7c080",
+        "link": "#a7c080",
+        "visited": "#d699b6",
+        "red": "#e67e80",
+        "orange": "#e69875",
+        "yellow": "#dbbc7f",
+        "green": "#a7c080",
+        "aqua": "#83c092",
+        "blue": "#7fbbb3",
+        "purple": "#d699b6"
+      }
+    },
+    "dark-medium": {
+      "name": "Dark Medium",
+      "mode": "dark",
+      "colors": {
+        "bg": "#2d353b",
+        "surface-1": "#343f44",
+        "surface-2": "#3d484d",
+        "surface-3": "#475258",
+        "surface-4": "#4f585e",
+        "faint": "#7a8478",
+        "muted": "#859289",
+        "subtle": "#9da9a0",
+        "text": "#d3c6aa",
+        "accent": "#a7c080",
+        "link": "#a7c080",
+        "visited": "#d699b6",
+        "red": "#e67e80",
+        "orange": "#e69875",
+        "yellow": "#dbbc7f",
+        "green": "#a7c080",
+        "aqua": "#83c092",
+        "blue": "#7fbbb3",
+        "purple": "#d699b6"
+      }
+    },
+    "dark-hard": {
+      "name": "Dark Hard",
+      "mode": "dark",
+      "colors": {
+        "bg": "#272e33",
+        "surface-1": "#2e383c",
+        "surface-2": "#374145",
+        "surface-3": "#414b50",
+        "surface-4": "#495156",
+        "faint": "#7a8478",
+        "muted": "#859289",
+        "subtle": "#9da9a0",
+        "text": "#d3c6aa",
+        "accent": "#a7c080",
+        "link": "#a7c080",
+        "visited": "#d699b6",
+        "red": "#e67e80",
+        "orange": "#e69875",
+        "yellow": "#dbbc7f",
+        "green": "#a7c080",
+        "aqua": "#83c092",
+        "blue": "#7fbbb3",
+        "purple": "#d699b6"
+      }
+    }
+  }
+}
