@@ -1,0 +1,66 @@
+{
+  "name": "Nord",
+  "source": "https://github.com/nordtheme/nord",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2016-present Sven Greb",
+  "pairs": {
+    "nord": {
+      "light": "light",
+      "dark": "dark"
+    }
+  },
+  "variants": {
+    "light": {
+      "name": "Light",
+      "mode": "light",
+      "colors": {
+        "bg": "#eceff4",
+        "sidebar": "#e5e9f0",
+        "surface-1": "#e5e9f0",
+        "surface-2": "#e5e9f0",
+        "surface-3": "#d8dee9",
+        "surface-4": "#d8dee9",
+        "faint": "#9ca6b8",
+        "muted": "#616e88",
+        "subtle": "#4c566a",
+        "text": "#2e3440",
+        "accent": "#5e81ac",
+        "link": "#5e81ac",
+        "visited": "#8c738c",
+        "red": "#bc6069",
+        "orange": "#a37063",
+        "yellow": "#857962",
+        "green": "#70816b",
+        "aqua": "#648085",
+        "blue": "#5e81ac",
+        "purple": "#8c738c"
+      }
+    },
+    "dark": {
+      "name": "Dark",
+      "mode": "dark",
+      "colors": {
+        "bg": "#2e3440",
+        "sidebar": "#3b4252",
+        "surface-1": "#3b4252",
+        "surface-2": "#434c5e",
+        "surface-3": "#434c5e",
+        "surface-4": "#4c566a",
+        "faint": "#616e88",
+        "muted": "#9ca6b8",
+        "subtle": "#d8dee9",
+        "text": "#eceff4",
+        "accent": "#88c0d0",
+        "link": "#88c0d0",
+        "visited": "#b48ead",
+        "red": "#bf616a",
+        "orange": "#d08770",
+        "yellow": "#ebcb8b",
+        "green": "#a3be8c",
+        "aqua": "#8fbcbb",
+        "blue": "#81a1c1",
+        "purple": "#b48ead"
+      }
+    }
+  }
+}

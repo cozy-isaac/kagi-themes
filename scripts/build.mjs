@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 import less from "less";
 import usercss from "usercss-meta";
 
-const VERSION = "2026.12.25";
+const VERSION = "2026.12.26";
 const REPO = "https://github.com/cozy-isaac/kagi-themes";
 const DEFAULTS = { light: "everforest_light_medium", dark: "everforest_dark_medium" };
 const SITES = {
@@ -100,14 +100,16 @@ ${mapping}
 `;
       if (css.length > limit)
         problems.push(`${site}/${scheme.id}-${pair}: over ${limit} characters`);
-      output(`css/${site}/${scheme.id}-${pair}.css`, css);
+      const file = pair === scheme.id ? pair : `${scheme.id}-${pair}`;
+      output(`css/${site}/${file}.css`, css);
     }
   }
 
   const variants = schemes.flatMap(({ id, name, variants }) =>
     Object.entries(variants).map(([variant, v]) => ({
-      key: `${id}_${variant.replaceAll("-", "_")}`,
-      label: `${name} ${v.name}`,
+      key: `${id}_${variant}`.replaceAll("-", "_"),
+      // "Tokyo Night", not "Tokyo Night Night"
+      label: name.endsWith(` ${v.name}`) ? name : `${name} ${v.name}`,
       ...v,
     })),
   );
@@ -124,7 +126,7 @@ ${mapping}
 @version ${VERSION}
 @updateURL ${REPO}/raw/main/${file}
 @supportURL ${REPO}/issues
-@description Popular color schemes for ${title}
+@description Color schemes from Vim, terminals and Linux desktops, for ${title}
 @author cozy-isaac
 @license MIT
 

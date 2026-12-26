@@ -1,0 +1,271 @@
+/* Tokyo Night for Kagi Assistant: Day and Night
+ * https://github.com/cozy-isaac/kagi-themes
+ * Colors: https://github.com/folke/tokyonight.nvim (Apache-2.0)
+ */
+
+:root {
+  --scheme-bg: #e1e2e7;
+  --scheme-sidebar: #d0d5e3;
+  --scheme-surface-1: #d0d5e3;
+  --scheme-surface-2: #d0d5e3;
+  --scheme-surface-3: #c4c8da;
+  --scheme-surface-4: #a8aecb;
+  --scheme-faint: #8990b3;
+  --scheme-muted: #68709a;
+  --scheme-subtle: #6172b0;
+  --scheme-text: #3760bf;
+  --scheme-accent: #2e7de9;
+  --scheme-link: #2e7de9;
+  --scheme-visited: #9854f1;
+  --scheme-red: #f52a65;
+  --scheme-orange: #b15c00;
+  --scheme-yellow: #8c6c3e;
+  --scheme-green: #587539;
+  --scheme-aqua: #387068;
+  --scheme-blue: #2e7de9;
+  --scheme-purple: #9854f1;
+}
+
+:root[data-theme="dark"] {
+  --scheme-bg: #1a1b26;
+  --scheme-sidebar: #16161e;
+  --scheme-surface-1: #292e42;
+  --scheme-surface-2: #292e42;
+  --scheme-surface-3: #3b4261;
+  --scheme-surface-4: #3b4261;
+  --scheme-faint: #545c7e;
+  --scheme-muted: #737aa2;
+  --scheme-subtle: #a9b1d6;
+  --scheme-text: #c0caf5;
+  --scheme-accent: #7aa2f7;
+  --scheme-link: #7aa2f7;
+  --scheme-visited: #bb9af7;
+  --scheme-red: #f7768e;
+  --scheme-orange: #ff9e64;
+  --scheme-yellow: #e0af68;
+  --scheme-green: #9ece6a;
+  --scheme-aqua: #73daca;
+  --scheme-blue: #7aa2f7;
+  --scheme-purple: #bb9af7;
+}
+
+/* Kagi Assistant's theme variables. The doubled :root makes these win over its own themes. */
+:root:root {
+  /* Neutral shades, from backgrounds to text */
+  --primary-white: var(--scheme-bg);
+  --primary-25: var(--scheme-surface-1);
+  --primary-50: var(--scheme-surface-1);
+  --primary-70: var(--scheme-surface-2);
+  --primary-100: var(--scheme-surface-3);
+  --primary-200: var(--scheme-surface-4);
+  --primary-300: var(--scheme-faint);
+  --primary-400: var(--scheme-muted);
+  --primary-600: var(--scheme-subtle);
+  --primary-700: var(--scheme-text);
+  --primary-800: var(--scheme-text);
+  --primary-850: var(--scheme-text);
+  --primary-900: var(--scheme-text);
+  --primary-950: var(--scheme-text);
+  --primary: var(--scheme-text);
+
+  /* Surfaces */
+  --color-sidebar: var(--scheme-sidebar);
+  --color-topbar: var(--scheme-sidebar); /* also the thread sidebar */
+  --color-modal: var(--scheme-surface-1);
+  --color-input: var(--scheme-surface-1);
+  --color-reply: var(--scheme-surface-2);
+  --color-tooltip: var(--scheme-surface-4);
+  --color-hover: color-mix(in srgb, var(--scheme-text) 8%, transparent);
+  --color-hover-group: color-mix(in srgb, var(--scheme-text) 14%, transparent);
+  --color-select: var(--scheme-surface-3);
+  --color-row-active: var(--scheme-surface-3);
+
+  /* Accents. The light one only fills backgrounds, so it stays neutral. */
+  --color-accent: var(--scheme-accent);
+  --color-accent-variant: var(--scheme-accent);
+  --color-accent-hover: color-mix(in srgb, var(--scheme-accent) 85%, var(--scheme-text));
+  --color-accent-link: var(--scheme-link);
+  --color-accent-light: var(--scheme-surface-3);
+  --color-on-accent: var(--scheme-bg);
+  --color-text-selection: color-mix(in srgb, var(--scheme-accent) 35%, transparent);
+  --color-focus: var(--scheme-accent);
+
+  /* Status colors */
+  --color-danger: var(--scheme-red);
+  --color-danger-bg: color-mix(in srgb, var(--scheme-red) 15%, var(--scheme-bg));
+  --color-danger-border: color-mix(in srgb, var(--scheme-red) 50%, var(--scheme-bg));
+  --color-warning: var(--scheme-orange);
+  --color-warning-bg: color-mix(in srgb, var(--scheme-orange) 15%, var(--scheme-bg));
+  --color-info: var(--scheme-blue);
+  --color-info-bg: color-mix(in srgb, var(--scheme-blue) 15%, var(--scheme-bg));
+  --color-success: var(--scheme-green);
+  --color-success-bg: var(--scheme-surface-2);
+  --color-thinking: var(--scheme-yellow);
+  --color-thinking-light: var(--scheme-surface-2);
+  --color-thinking-border: var(--scheme-surface-4);
+  --color-steps-bar-cool: var(--scheme-surface-1);
+  --color-steps-bar-warm: var(--scheme-surface-1);
+
+  /* Assistant's fixed colors */
+  --color-yellow: var(--scheme-yellow);
+  --color-purple-300: var(--scheme-subtle);
+  --color-purple-500: var(--scheme-purple);
+  --color-purple-600: var(--scheme-accent);
+  --color-purple-800: var(--scheme-accent);
+  --color-kagi-purple-100: var(--scheme-surface-2);
+  --color-kagi-purple-200: var(--scheme-subtle);
+  --color-kagi-purple-300: var(--scheme-accent);
+  --color-kagi-purple-400: var(--scheme-accent);
+  --color-kagi-purple-500: var(--scheme-accent);
+  --color-kagi-purple-600: var(--scheme-accent);
+  --color-kagi-purple-700: var(--scheme-accent);
+  --color-kagi-purple-800: var(--scheme-accent);
+  --color-red-300: var(--scheme-red);
+  --color-red-600: var(--scheme-red);
+  --color-rose-500: var(--scheme-red);
+  --color-orange-300: var(--scheme-orange);
+  --color-orange-500: var(--scheme-orange);
+  --color-orange-600: var(--scheme-orange);
+  --color-amber-500: var(--scheme-yellow);
+  --color-lime-500: var(--scheme-green);
+  --color-green-300: var(--scheme-green);
+  --color-green-600: var(--scheme-green);
+  --color-emerald-500: var(--scheme-green);
+  --color-teal-500: var(--scheme-aqua);
+  --color-cyan-500: var(--scheme-aqua);
+  --color-sky-500: var(--scheme-blue);
+  --color-blue-300: var(--scheme-blue);
+  --color-blue-600: var(--scheme-blue);
+  --color-indigo-400: var(--scheme-blue);
+  --color-indigo-500: var(--scheme-blue);
+  --color-violet-500: var(--scheme-purple);
+  --color-fuchsia-500: var(--scheme-purple);
+  --color-tier-chat: var(--scheme-blue);
+  --color-tier-lab: var(--scheme-yellow);
+  --color-tier-worker: var(--scheme-aqua);
+  --color-token-output: var(--scheme-purple);
+}
+
+.bg-accent.text-white,
+.bg-accent-variant.text-white {
+  color: var(--scheme-bg);
+}
+
+/* Boxes in the sidebar, so they stand out in schemes where it matches the input color */
+.sidebar {
+  --color-input: var(--scheme-bg);
+  --color-primary-50: var(--scheme-bg);
+}
+
+/* Selected tabs and menu items */
+.bg-accent\/15 {
+  background-color: var(--scheme-surface-3);
+}
+
+.placeholder\:text-primary-200::placeholder,
+.placeholder\:text-primary-300::placeholder {
+  color: var(--scheme-muted);
+}
+
+.bg-tooltip,
+.bg-tooltip :is(.text-white, .text-graphite-200) {
+  color: var(--scheme-text);
+}
+
+/* Links in messages. :where() lets citations and link buttons keep their own colors. */
+.assistant-prose a:where(:not(sup > a, [class])) {
+  color: var(--scheme-link);
+}
+
+/* Citation numbers: neutral behind the accent color */
+.assistant-prose sup > a {
+  background: var(--scheme-surface-2);
+}
+
+.assistant-prose sup > a:hover,
+.assistant-prose sup > a.citation-active {
+  background: var(--scheme-surface-4);
+}
+
+/* Code highlighting, by Pygments token */
+:root:root .codehilite {
+  --ch-hill: var(--scheme-surface-3);
+  --ch-hll: var(--scheme-surface-3);
+  --ch-c: var(--scheme-muted);
+  --ch-ch: var(--scheme-muted);
+  --ch-cm: var(--scheme-muted);
+  --ch-cpf: var(--scheme-muted);
+  --ch-c1: var(--scheme-muted);
+  --ch-cs: var(--scheme-muted);
+  --ch-sd: var(--scheme-muted);
+  --ch-go: var(--scheme-muted);
+  --ch-w: var(--scheme-muted);
+  --ch-k: var(--scheme-red);
+  --ch-kc: var(--scheme-red);
+  --ch-kd: var(--scheme-red);
+  --ch-kn: var(--scheme-red);
+  --ch-kp: var(--scheme-red);
+  --ch-kr: var(--scheme-red);
+  --ch-nt: var(--scheme-red);
+  --ch-ow: var(--scheme-red);
+  --ch-err: var(--scheme-red);
+  --ch-err-b: var(--scheme-red);
+  --ch-gr: var(--scheme-red);
+  --ch-gd: var(--scheme-red);
+  --ch-gt: var(--scheme-red);
+  --ch-kt: var(--scheme-yellow);
+  --ch-nc: var(--scheme-yellow);
+  --ch-nn: var(--scheme-yellow);
+  --ch-no: var(--scheme-yellow);
+  --ch-gu: var(--scheme-yellow);
+  --ch-o: var(--scheme-orange);
+  --ch-p: var(--scheme-orange);
+  --ch-cp: var(--scheme-orange);
+  --ch-nl: var(--scheme-orange);
+  --ch-esc: var(--scheme-orange);
+  --ch-se: var(--scheme-orange);
+  --ch-si: var(--scheme-orange);
+  --ch-ni: var(--scheme-orange);
+  --ch-s: var(--scheme-green);
+  --ch-sa: var(--scheme-green);
+  --ch-sb: var(--scheme-green);
+  --ch-sc: var(--scheme-green);
+  --ch-dl: var(--scheme-green);
+  --ch-s2: var(--scheme-green);
+  --ch-sh: var(--scheme-green);
+  --ch-sx: var(--scheme-green);
+  --ch-s1: var(--scheme-green);
+  --ch-ss: var(--scheme-green);
+  --ch-nf: var(--scheme-green);
+  --ch-fm: var(--scheme-green);
+  --ch-gi: var(--scheme-green);
+  --ch-gh: var(--scheme-green);
+  --ch-na: var(--scheme-aqua);
+  --ch-nd: var(--scheme-aqua);
+  --ch-bp: var(--scheme-aqua);
+  --ch-sr: var(--scheme-aqua);
+  --ch-m: var(--scheme-purple);
+  --ch-mb: var(--scheme-purple);
+  --ch-mf: var(--scheme-purple);
+  --ch-mh: var(--scheme-purple);
+  --ch-mi: var(--scheme-purple);
+  --ch-mo: var(--scheme-purple);
+  --ch-il: var(--scheme-purple);
+  --ch-ld: var(--scheme-purple);
+  --ch-l: var(--scheme-purple);
+  --ch-nb: var(--scheme-blue);
+  --ch-nv: var(--scheme-blue);
+  --ch-vc: var(--scheme-blue);
+  --ch-vg: var(--scheme-blue);
+  --ch-vi: var(--scheme-blue);
+  --ch-vm: var(--scheme-blue);
+  --ch-ne: var(--scheme-blue);
+  --ch-g: var(--scheme-text);
+  --ch-ge: var(--scheme-text);
+  --ch-gs: var(--scheme-text);
+  --ch-gp: var(--scheme-text);
+  --ch-n: var(--scheme-text);
+  --ch-nx: var(--scheme-text);
+  --ch-py: var(--scheme-text);
+  --ch-x: var(--scheme-text);
+}

@@ -1,0 +1,125 @@
+{
+  "name": "Tokyo Night",
+  "source": "https://github.com/folke/tokyonight.nvim",
+  "license": "Apache-2.0",
+  "pairs": {
+    "night": {
+      "light": "day",
+      "dark": "night"
+    },
+    "storm": {
+      "light": "day",
+      "dark": "storm"
+    },
+    "moon": {
+      "light": "day",
+      "dark": "moon"
+    }
+  },
+  "variants": {
+    "day": {
+      "name": "Day",
+      "mode": "light",
+      "colors": {
+        "bg": "#e1e2e7",
+        "sidebar": "#d0d5e3",
+        "surface-1": "#d0d5e3",
+        "surface-2": "#d0d5e3",
+        "surface-3": "#c4c8da",
+        "surface-4": "#a8aecb",
+        "faint": "#8990b3",
+        "muted": "#68709a",
+        "subtle": "#6172b0",
+        "text": "#3760bf",
+        "accent": "#2e7de9",
+        "link": "#2e7de9",
+        "visited": "#9854f1",
+        "red": "#f52a65",
+        "orange": "#b15c00",
+        "yellow": "#8c6c3e",
+        "green": "#587539",
+        "aqua": "#387068",
+        "blue": "#2e7de9",
+        "purple": "#9854f1"
+      }
+    },
+    "night": {
+      "name": "Night",
+      "mode": "dark",
+      "colors": {
+        "bg": "#1a1b26",
+        "sidebar": "#16161e",
+        "surface-1": "#292e42",
+        "surface-2": "#292e42",
+        "surface-3": "#3b4261",
+        "surface-4": "#3b4261",
+        "faint": "#545c7e",
+        "muted": "#737aa2",
+        "subtle": "#a9b1d6",
+        "text": "#c0caf5",
+        "accent": "#7aa2f7",
+        "link": "#7aa2f7",
+        "visited": "#bb9af7",
+        "red": "#f7768e",
+        "orange": "#ff9e64",
+        "yellow": "#e0af68",
+        "green": "#9ece6a",
+        "aqua": "#73daca",
+        "blue": "#7aa2f7",
+        "purple": "#bb9af7"
+      }
+    },
+    "storm": {
+      "name": "Storm",
+      "mode": "dark",
+      "colors": {
+        "bg": "#24283b",
+        "sidebar": "#1f2335",
+        "surface-1": "#292e42",
+        "surface-2": "#292e42",
+        "surface-3": "#3b4261",
+        "surface-4": "#3b4261",
+        "faint": "#545c7e",
+        "muted": "#737aa2",
+        "subtle": "#a9b1d6",
+        "text": "#c0caf5",
+        "accent": "#7aa2f7",
+        "link": "#7aa2f7",
+        "visited": "#bb9af7",
+        "red": "#f7768e",
+        "orange": "#ff9e64",
+        "yellow": "#e0af68",
+        "green": "#9ece6a",
+        "aqua": "#73daca",
+        "blue": "#7aa2f7",
+        "purple": "#bb9af7"
+      }
+    },
+    "moon": {
+      "name": "Moon",
+      "mode": "dark",
+      "colors": {
+        "bg": "#222436",
+        "sidebar": "#1e2030",
+        "surface-1": "#2f334d",
+        "surface-2": "#2f334d",
+        "surface-3": "#3b4261",
+        "surface-4": "#3b4261",
+        "faint": "#545c7e",
+        "muted": "#737aa2",
+        "subtle": "#828bb8",
+        "text": "#c8d3f5",
+        "accent": "#82aaff",
+        "link": "#82aaff",
+        "visited": "#c099ff",
+        "red": "#ff757f",
+        "orange": "#ff966c",
+        "yellow": "#ffc777",
+        "green": "#c3e88d",
+        "aqua": "#4fd6be",
+        "blue": "#82aaff",
+        "purple": "#c099ff"
+      }
+    }
+  }
+}

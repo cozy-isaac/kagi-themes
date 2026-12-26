@@ -1,14 +1,21 @@
 # Kagi Themes
 
-Popular color schemes for [Kagi](https://kagi.com) Search and Assistant, in light and dark. This is an unofficial community project.
+The color schemes you know from Vim, terminals and Linux desktops, for [Kagi](https://kagi.com) Search and Assistant. Each comes in light and dark. This is an unofficial community project.
 
-![Kagi Search and Assistant in Catppuccin, Everforest and Gruvbox, each half light and half dark](assets/preview.webp)
+![Kagi Search in all six color schemes, each half light and half dark](assets/search.webp)
 
-| Scheme                                                 | Light              | Dark                     |
-| ------------------------------------------------------ | ------------------ | ------------------------ |
-| [Catppuccin](https://github.com/catppuccin/catppuccin) | Latte              | Frappé, Macchiato, Mocha |
-| [Everforest](https://github.com/sainnhe/everforest)    | Soft, Medium, Hard | Soft, Medium, Hard       |
-| [Gruvbox](https://github.com/morhetz/gruvbox)          | Soft, Medium, Hard | Soft, Medium, Hard       |
+![Kagi Assistant in all six color schemes, each half light and half dark](assets/assistant.webp)
+
+| Scheme                                                    | Light              | Dark                     |
+| --------------------------------------------------------- | ------------------ | ------------------------ |
+| [Catppuccin](https://github.com/catppuccin/catppuccin)    | Latte              | Frappé, Macchiato, Mocha |
+| [Everforest](https://github.com/sainnhe/everforest)       | Soft, Medium, Hard | Soft, Medium, Hard       |
+| [Gruvbox](https://github.com/morhetz/gruvbox)             | Soft, Medium, Hard | Soft, Medium, Hard       |
+| [Nord](https://github.com/nordtheme/nord)                 | Light\*            | Dark                     |
+| [Rosé Pine](https://github.com/rose-pine/rose-pine-theme) | Dawn               | Main, Moon               |
+| [Tokyo Night](https://github.com/folke/tokyonight.nvim)   | Day                | Night, Storm, Moon       |
+
+\* Nord has no official light theme. This one uses its light backgrounds, with some accent colors darkened so they stay readable.
 
 The themes follow the light or dark theme you choose in each product's settings.
 
