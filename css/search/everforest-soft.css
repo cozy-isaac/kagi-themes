@@ -5,6 +5,7 @@
 
 :root {
   --scheme-bg: #f3ead3;
+  --scheme-sidebar: #e5dfc5;
   --scheme-surface-1: #eae4ca;
   --scheme-surface-2: #e5dfc5;
   --scheme-surface-3: #ddd8be;
@@ -27,6 +28,7 @@
 
 :root:is(.theme_dark, .theme_moon_dark) {
   --scheme-bg: #333c43;
+  --scheme-sidebar: #293136;
   --scheme-surface-1: #3a464c;
   --scheme-surface-2: #434f55;
   --scheme-surface-3: #4d5960;
@@ -50,6 +52,7 @@
 @media (prefers-color-scheme: dark) {
   :root:is(.theme_dark_conditional, .theme_moon_dark_conditional) {
     --scheme-bg: #333c43;
+    --scheme-sidebar: #293136;
     --scheme-surface-1: #3a464c;
     --scheme-surface-2: #434f55;
     --scheme-surface-3: #4d5960;
@@ -210,6 +213,67 @@
   --code-p: var(--scheme-text);
 }
 
+::selection {
+  color: var(--scheme-bg);
+  background-color: var(--scheme-accent);
+}
+
+/* Colors Kagi sets without a variable */
+.k_ui_toggle_switch input:checked ~ .k_ui_toggle_switch_bar::after {
+  background-color: var(--scheme-bg);
+}
+
+.btn.--purple-900,
+.btn.--danger,
+.btn.--yellow {
+  color: var(--scheme-bg);
+}
+
+.__sri_more_menu .more-menu-subscribe {
+  color: var(--scheme-text);
+  background-color: var(--scheme-surface-3);
+}
+
+/* The keyboard shortcuts window is always dark in Kagi's own themes */
+.k-ui-modal.__dark {
+  color: var(--scheme-text);
+  background-color: var(--scheme-surface-1);
+}
+
+#help_modal a {
+  color: var(--scheme-link);
+}
+
+.k_ui_toast_header i,
+.k_ui_toast_header i.alert {
+  color: var(--scheme-orange);
+}
+
+.k_ui_toast_header i.success {
+  color: var(--scheme-green);
+}
+
+#amenities_widget .open {
+  color: var(--scheme-green);
+}
+
+#amenities_widget .closed {
+  color: var(--scheme-red);
+}
+
+#amenities_widget .amenities_stars,
+#inline_map .inline_map_stars {
+  color: var(--scheme-yellow);
+}
+
+.__sri-rating-stars::before {
+  background-image: linear-gradient(
+    90deg,
+    var(--scheme-yellow) var(--percent),
+    var(--rating-star_background) var(--percent)
+  );
+}
+
 /* Code highlighting, by Pygments token */
 :root:root .codehilite {
   --ch-hill: var(--scheme-surface-3);
@@ -291,65 +355,4 @@
   --ch-nx: var(--scheme-text);
   --ch-py: var(--scheme-text);
   --ch-x: var(--scheme-text);
-}
-
-::selection {
-  color: var(--scheme-bg);
-  background-color: var(--scheme-accent);
-}
-
-/* Colors Kagi sets without a variable */
-.k_ui_toggle_switch input:checked ~ .k_ui_toggle_switch_bar::after {
-  background-color: var(--scheme-bg);
-}
-
-.btn.--purple-900,
-.btn.--danger,
-.btn.--yellow {
-  color: var(--scheme-bg);
-}
-
-.__sri_more_menu .more-menu-subscribe {
-  color: var(--scheme-text);
-  background-color: var(--scheme-surface-3);
-}
-
-/* The keyboard shortcuts window is always dark in Kagi's own themes */
-.k-ui-modal.__dark {
-  color: var(--scheme-text);
-  background-color: var(--scheme-surface-1);
-}
-
-#help_modal a {
-  color: var(--scheme-link);
-}
-
-.k_ui_toast_header i,
-.k_ui_toast_header i.alert {
-  color: var(--scheme-orange);
-}
-
-.k_ui_toast_header i.success {
-  color: var(--scheme-green);
-}
-
-#amenities_widget .open {
-  color: var(--scheme-green);
-}
-
-#amenities_widget .closed {
-  color: var(--scheme-red);
-}
-
-#amenities_widget .amenities_stars,
-#inline_map .inline_map_stars {
-  color: var(--scheme-yellow);
-}
-
-.__sri-rating-stars::before {
-  background-image: linear-gradient(
-    90deg,
-    var(--scheme-yellow) var(--percent),
-    var(--rating-star_background) var(--percent)
-  );
 }

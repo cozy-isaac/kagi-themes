@@ -23,6 +23,7 @@
       "mode": "light",
       "colors": {
         "bg": "#eff1f5",
+        "sidebar": "#e6e9ef",
         "surface-1": "#e6e9ef",
         "surface-2": "#dce0e8",
         "surface-3": "#ccd0da",
@@ -48,6 +49,7 @@
       "mode": "dark",
       "colors": {
         "bg": "#303446",
+        "sidebar": "#292c3c",
         "surface-1": "#414559",
         "surface-2": "#51576d",
         "surface-3": "#51576d",
@@ -73,6 +75,7 @@
       "mode": "dark",
       "colors": {
         "bg": "#24273a",
+        "sidebar": "#1e2030",
         "surface-1": "#363a4f",
         "surface-2": "#494d64",
         "surface-3": "#494d64",
@@ -98,6 +101,7 @@
       "mode": "dark",
       "colors": {
         "bg": "#1e1e2e",
+        "sidebar": "#181825",
         "surface-1": "#313244",
         "surface-2": "#45475a",
         "surface-3": "#45475a",

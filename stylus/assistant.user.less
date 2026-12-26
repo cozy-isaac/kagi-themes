@@ -1,0 +1,603 @@
+/* ==UserStyle==
+@name Kagi Assistant Themes
+@namespace github.com/cozy-isaac/kagi-themes/assistant
+@homepageURL https://github.com/cozy-isaac/kagi-themes
+@version 2026.12.25
+@updateURL https://github.com/cozy-isaac/kagi-themes/raw/main/stylus/assistant.user.less
+@supportURL https://github.com/cozy-isaac/kagi-themes/issues
+@description Popular color schemes for Kagi Assistant
+@author cozy-isaac
+@license MIT
+
+@preprocessor less
+@var select lightTheme "When Kagi is light" ["catppuccin_latte:Catppuccin Latte", "everforest_light_soft:Everforest Light Soft", "everforest_light_medium:Everforest Light Medium*", "everforest_light_hard:Everforest Light Hard", "gruvbox_light_soft:Gruvbox Light Soft", "gruvbox_light_medium:Gruvbox Light Medium", "gruvbox_light_hard:Gruvbox Light Hard", "catppuccin_frappe:Catppuccin Frappé", "catppuccin_macchiato:Catppuccin Macchiato", "catppuccin_mocha:Catppuccin Mocha", "everforest_dark_soft:Everforest Dark Soft", "everforest_dark_medium:Everforest Dark Medium", "everforest_dark_hard:Everforest Dark Hard", "gruvbox_dark_soft:Gruvbox Dark Soft", "gruvbox_dark_medium:Gruvbox Dark Medium", "gruvbox_dark_hard:Gruvbox Dark Hard"]
+@var select darkTheme "When Kagi is dark" ["catppuccin_frappe:Catppuccin Frappé", "catppuccin_macchiato:Catppuccin Macchiato", "catppuccin_mocha:Catppuccin Mocha", "everforest_dark_soft:Everforest Dark Soft", "everforest_dark_medium:Everforest Dark Medium*", "everforest_dark_hard:Everforest Dark Hard", "gruvbox_dark_soft:Gruvbox Dark Soft", "gruvbox_dark_medium:Gruvbox Dark Medium", "gruvbox_dark_hard:Gruvbox Dark Hard", "catppuccin_latte:Catppuccin Latte", "everforest_light_soft:Everforest Light Soft", "everforest_light_medium:Everforest Light Medium", "everforest_light_hard:Everforest Light Hard", "gruvbox_light_soft:Gruvbox Light Soft", "gruvbox_light_medium:Gruvbox Light Medium", "gruvbox_light_hard:Gruvbox Light Hard"]
+==/UserStyle== */
+
+/* Generated file: edit sites/assistant.css or schemes/ instead. */
+
+@schemes: {
+  @catppuccin_latte: {
+    --scheme-bg: #eff1f5;
+    --scheme-sidebar: #e6e9ef;
+    --scheme-surface-1: #e6e9ef;
+    --scheme-surface-2: #dce0e8;
+    --scheme-surface-3: #ccd0da;
+    --scheme-surface-4: #bcc0cc;
+    --scheme-faint: #9ca0b0;
+    --scheme-muted: #8c8fa1;
+    --scheme-subtle: #6c6f85;
+    --scheme-text: #4c4f69;
+    --scheme-accent: #8839ef;
+    --scheme-link: #1e66f5;
+    --scheme-visited: #8839ef;
+    --scheme-red: #d20f39;
+    --scheme-orange: #fe640b;
+    --scheme-yellow: #df8e1d;
+    --scheme-green: #40a02b;
+    --scheme-aqua: #179299;
+    --scheme-blue: #1e66f5;
+    --scheme-purple: #8839ef;
+  }
+  @catppuccin_frappe: {
+    --scheme-bg: #303446;
+    --scheme-sidebar: #292c3c;
+    --scheme-surface-1: #414559;
+    --scheme-surface-2: #51576d;
+    --scheme-surface-3: #51576d;
+    --scheme-surface-4: #626880;
+    --scheme-faint: #737994;
+    --scheme-muted: #838ba7;
+    --scheme-subtle: #a5adce;
+    --scheme-text: #c6d0f5;
+    --scheme-accent: #ca9ee6;
+    --scheme-link: #8caaee;
+    --scheme-visited: #ca9ee6;
+    --scheme-red: #e78284;
+    --scheme-orange: #ef9f76;
+    --scheme-yellow: #e5c890;
+    --scheme-green: #a6d189;
+    --scheme-aqua: #81c8be;
+    --scheme-blue: #8caaee;
+    --scheme-purple: #ca9ee6;
+  }
+  @catppuccin_macchiato: {
+    --scheme-bg: #24273a;
+    --scheme-sidebar: #1e2030;
+    --scheme-surface-1: #363a4f;
+    --scheme-surface-2: #494d64;
+    --scheme-surface-3: #494d64;
+    --scheme-surface-4: #5b6078;
+    --scheme-faint: #6e738d;
+    --scheme-muted: #8087a2;
+    --scheme-subtle: #a5adcb;
+    --scheme-text: #cad3f5;
+    --scheme-accent: #c6a0f6;
+    --scheme-link: #8aadf4;
+    --scheme-visited: #c6a0f6;
+    --scheme-red: #ed8796;
+    --scheme-orange: #f5a97f;
+    --scheme-yellow: #eed49f;
+    --scheme-green: #a6da95;
+    --scheme-aqua: #8bd5ca;
+    --scheme-blue: #8aadf4;
+    --scheme-purple: #c6a0f6;
+  }
+  @catppuccin_mocha: {
+    --scheme-bg: #1e1e2e;
+    --scheme-sidebar: #181825;
+    --scheme-surface-1: #313244;
+    --scheme-surface-2: #45475a;
+    --scheme-surface-3: #45475a;
+    --scheme-surface-4: #585b70;
+    --scheme-faint: #6c7086;
+    --scheme-muted: #7f849c;
+    --scheme-subtle: #a6adc8;
+    --scheme-text: #cdd6f4;
+    --scheme-accent: #cba6f7;
+    --scheme-link: #89b4fa;
+    --scheme-visited: #cba6f7;
+    --scheme-red: #f38ba8;
+    --scheme-orange: #fab387;
+    --scheme-yellow: #f9e2af;
+    --scheme-green: #a6e3a1;
+    --scheme-aqua: #94e2d5;
+    --scheme-blue: #89b4fa;
+    --scheme-purple: #cba6f7;
+  }
+  @everforest_light_soft: {
+    --scheme-bg: #f3ead3;
+    --scheme-sidebar: #e5dfc5;
+    --scheme-surface-1: #eae4ca;
+    --scheme-surface-2: #e5dfc5;
+    --scheme-surface-3: #ddd8be;
+    --scheme-surface-4: #d8d3ba;
+    --scheme-faint: #a6b0a0;
+    --scheme-muted: #939f91;
+    --scheme-subtle: #829181;
+    --scheme-text: #5c6a72;
+    --scheme-accent: #8da101;
+    --scheme-link: #8da101;
+    --scheme-visited: #df69ba;
+    --scheme-red: #f85552;
+    --scheme-orange: #f57d26;
+    --scheme-yellow: #dfa000;
+    --scheme-green: #8da101;
+    --scheme-aqua: #35a77c;
+    --scheme-blue: #3a94c5;
+    --scheme-purple: #df69ba;
+  }
+  @everforest_light_medium: {
+    --scheme-bg: #fdf6e3;
+    --scheme-sidebar: #efebd4;
+    --scheme-surface-1: #f4f0d9;
+    --scheme-surface-2: #efebd4;
+    --scheme-surface-3: #e6e2cc;
+    --scheme-surface-4: #e0dcc7;
+    --scheme-faint: #a6b0a0;
+    --scheme-muted: #939f91;
+    --scheme-subtle: #829181;
+    --scheme-text: #5c6a72;
+    --scheme-accent: #8da101;
+    --scheme-link: #8da101;
+    --scheme-visited: #df69ba;
+    --scheme-red: #f85552;
+    --scheme-orange: #f57d26;
+    --scheme-yellow: #dfa000;
+    --scheme-green: #8da101;
+    --scheme-aqua: #35a77c;
+    --scheme-blue: #3a94c5;
+    --scheme-purple: #df69ba;
+  }
+  @everforest_light_hard: {
+    --scheme-bg: #fffbef;
+    --scheme-sidebar: #f2efdf;
+    --scheme-surface-1: #f8f5e4;
+    --scheme-surface-2: #f2efdf;
+    --scheme-surface-3: #edeada;
+    --scheme-surface-4: #e8e5d5;
+    --scheme-faint: #a6b0a0;
+    --scheme-muted: #939f91;
+    --scheme-subtle: #829181;
+    --scheme-text: #5c6a72;
+    --scheme-accent: #8da101;
+    --scheme-link: #8da101;
+    --scheme-visited: #df69ba;
+    --scheme-red: #f85552;
+    --scheme-orange: #f57d26;
+    --scheme-yellow: #dfa000;
+    --scheme-green: #8da101;
+    --scheme-aqua: #35a77c;
+    --scheme-blue: #3a94c5;
+    --scheme-purple: #df69ba;
+  }
+  @everforest_dark_soft: {
+    --scheme-bg: #333c43;
+    --scheme-sidebar: #293136;
+    --scheme-surface-1: #3a464c;
+    --scheme-surface-2: #434f55;
+    --scheme-surface-3: #4d5960;
+    --scheme-surface-4: #555f66;
+    --scheme-faint: #7a8478;
+    --scheme-muted: #859289;
+    --scheme-subtle: #9da9a0;
+    --scheme-text: #d3c6aa;
+    --scheme-accent: #a7c080;
+    --scheme-link: #a7c080;
+    --scheme-visited: #d699b6;
+    --scheme-red: #e67e80;
+    --scheme-orange: #e69875;
+    --scheme-yellow: #dbbc7f;
+    --scheme-green: #a7c080;
+    --scheme-aqua: #83c092;
+    --scheme-blue: #7fbbb3;
+    --scheme-purple: #d699b6;
+  }
+  @everforest_dark_medium: {
+    --scheme-bg: #2d353b;
+    --scheme-sidebar: #232a2e;
+    --scheme-surface-1: #343f44;
+    --scheme-surface-2: #3d484d;
+    --scheme-surface-3: #475258;
+    --scheme-surface-4: #4f585e;
+    --scheme-faint: #7a8478;
+    --scheme-muted: #859289;
+    --scheme-subtle: #9da9a0;
+    --scheme-text: #d3c6aa;
+    --scheme-accent: #a7c080;
+    --scheme-link: #a7c080;
+    --scheme-visited: #d699b6;
+    --scheme-red: #e67e80;
+    --scheme-orange: #e69875;
+    --scheme-yellow: #dbbc7f;
+    --scheme-green: #a7c080;
+    --scheme-aqua: #83c092;
+    --scheme-blue: #7fbbb3;
+    --scheme-purple: #d699b6;
+  }
+  @everforest_dark_hard: {
+    --scheme-bg: #272e33;
+    --scheme-sidebar: #1e2326;
+    --scheme-surface-1: #2e383c;
+    --scheme-surface-2: #374145;
+    --scheme-surface-3: #414b50;
+    --scheme-surface-4: #495156;
+    --scheme-faint: #7a8478;
+    --scheme-muted: #859289;
+    --scheme-subtle: #9da9a0;
+    --scheme-text: #d3c6aa;
+    --scheme-accent: #a7c080;
+    --scheme-link: #a7c080;
+    --scheme-visited: #d699b6;
+    --scheme-red: #e67e80;
+    --scheme-orange: #e69875;
+    --scheme-yellow: #dbbc7f;
+    --scheme-green: #a7c080;
+    --scheme-aqua: #83c092;
+    --scheme-blue: #7fbbb3;
+    --scheme-purple: #d699b6;
+  }
+  @gruvbox_light_soft: {
+    --scheme-bg: #f2e5bc;
+    --scheme-sidebar: #ebdbb2;
+    --scheme-surface-1: #ebdbb2;
+    --scheme-surface-2: #d5c4a1;
+    --scheme-surface-3: #d5c4a1;
+    --scheme-surface-4: #bdae93;
+    --scheme-faint: #a89984;
+    --scheme-muted: #928374;
+    --scheme-subtle: #7c6f64;
+    --scheme-text: #3c3836;
+    --scheme-accent: #b57614;
+    --scheme-link: #076678;
+    --scheme-visited: #8f3f71;
+    --scheme-red: #9d0006;
+    --scheme-orange: #af3a03;
+    --scheme-yellow: #b57614;
+    --scheme-green: #79740e;
+    --scheme-aqua: #427b58;
+    --scheme-blue: #076678;
+    --scheme-purple: #8f3f71;
+  }
+  @gruvbox_light_medium: {
+    --scheme-bg: #fbf1c7;
+    --scheme-sidebar: #f2e5bc;
+    --scheme-surface-1: #f2e5bc;
+    --scheme-surface-2: #ebdbb2;
+    --scheme-surface-3: #d5c4a1;
+    --scheme-surface-4: #bdae93;
+    --scheme-faint: #a89984;
+    --scheme-muted: #928374;
+    --scheme-subtle: #7c6f64;
+    --scheme-text: #3c3836;
+    --scheme-accent: #b57614;
+    --scheme-link: #076678;
+    --scheme-visited: #8f3f71;
+    --scheme-red: #9d0006;
+    --scheme-orange: #af3a03;
+    --scheme-yellow: #b57614;
+    --scheme-green: #79740e;
+    --scheme-aqua: #427b58;
+    --scheme-blue: #076678;
+    --scheme-purple: #8f3f71;
+  }
+  @gruvbox_light_hard: {
+    --scheme-bg: #f9f5d7;
+    --scheme-sidebar: #f2e5bc;
+    --scheme-surface-1: #f2e5bc;
+    --scheme-surface-2: #ebdbb2;
+    --scheme-surface-3: #d5c4a1;
+    --scheme-surface-4: #bdae93;
+    --scheme-faint: #a89984;
+    --scheme-muted: #928374;
+    --scheme-subtle: #7c6f64;
+    --scheme-text: #3c3836;
+    --scheme-accent: #b57614;
+    --scheme-link: #076678;
+    --scheme-visited: #8f3f71;
+    --scheme-red: #9d0006;
+    --scheme-orange: #af3a03;
+    --scheme-yellow: #b57614;
+    --scheme-green: #79740e;
+    --scheme-aqua: #427b58;
+    --scheme-blue: #076678;
+    --scheme-purple: #8f3f71;
+  }
+  @gruvbox_dark_soft: {
+    --scheme-bg: #32302f;
+    --scheme-sidebar: #282828;
+    --scheme-surface-1: #3c3836;
+    --scheme-surface-2: #504945;
+    --scheme-surface-3: #504945;
+    --scheme-surface-4: #665c54;
+    --scheme-faint: #7c6f64;
+    --scheme-muted: #928374;
+    --scheme-subtle: #a89984;
+    --scheme-text: #ebdbb2;
+    --scheme-accent: #fabd2f;
+    --scheme-link: #83a598;
+    --scheme-visited: #d3869b;
+    --scheme-red: #fb4934;
+    --scheme-orange: #fe8019;
+    --scheme-yellow: #fabd2f;
+    --scheme-green: #b8bb26;
+    --scheme-aqua: #8ec07c;
+    --scheme-blue: #83a598;
+    --scheme-purple: #d3869b;
+  }
+  @gruvbox_dark_medium: {
+    --scheme-bg: #282828;
+    --scheme-sidebar: #1d2021;
+    --scheme-surface-1: #32302f;
+    --scheme-surface-2: #3c3836;
+    --scheme-surface-3: #504945;
+    --scheme-surface-4: #665c54;
+    --scheme-faint: #7c6f64;
+    --scheme-muted: #928374;
+    --scheme-subtle: #a89984;
+    --scheme-text: #ebdbb2;
+    --scheme-accent: #fabd2f;
+    --scheme-link: #83a598;
+    --scheme-visited: #d3869b;
+    --scheme-red: #fb4934;
+    --scheme-orange: #fe8019;
+    --scheme-yellow: #fabd2f;
+    --scheme-green: #b8bb26;
+    --scheme-aqua: #8ec07c;
+    --scheme-blue: #83a598;
+    --scheme-purple: #d3869b;
+  }
+  @gruvbox_dark_hard: {
+    --scheme-bg: #1d2021;
+    --scheme-sidebar: #282828;
+    --scheme-surface-1: #282828;
+    --scheme-surface-2: #3c3836;
+    --scheme-surface-3: #504945;
+    --scheme-surface-4: #665c54;
+    --scheme-faint: #7c6f64;
+    --scheme-muted: #928374;
+    --scheme-subtle: #a89984;
+    --scheme-text: #ebdbb2;
+    --scheme-accent: #fabd2f;
+    --scheme-link: #83a598;
+    --scheme-visited: #d3869b;
+    --scheme-red: #fb4934;
+    --scheme-orange: #fe8019;
+    --scheme-yellow: #fabd2f;
+    --scheme-green: #b8bb26;
+    --scheme-aqua: #8ec07c;
+    --scheme-blue: #83a598;
+    --scheme-purple: #d3869b;
+  }
+}
+
+#scheme(@name) {
+  @colors: @schemes[@@name];
+  @colors();
+}
+
+@-moz-document regexp("https://(assistant\\.kagi\\.com|kagi\\.com/assistant)(/.*|\\?.*|#.*)?") {
+:root {
+  #scheme(@lightTheme);
+}
+
+:root[data-theme="dark"] {
+  #scheme(@darkTheme);
+}
+
+/* Kagi Assistant's theme variables. The doubled :root makes these win over its own themes. */
+:root:root {
+  /* Neutral shades, from backgrounds to text */
+  --primary-white: var(--scheme-bg);
+  --primary-25: var(--scheme-surface-1);
+  --primary-50: var(--scheme-surface-1);
+  --primary-70: var(--scheme-surface-2);
+  --primary-100: var(--scheme-surface-3);
+  --primary-200: var(--scheme-surface-4);
+  --primary-300: var(--scheme-faint);
+  --primary-400: var(--scheme-muted);
+  --primary-600: var(--scheme-subtle);
+  --primary-700: var(--scheme-text);
+  --primary-800: var(--scheme-text);
+  --primary-850: var(--scheme-text);
+  --primary-900: var(--scheme-text);
+  --primary-950: var(--scheme-text);
+  --primary: var(--scheme-text);
+
+  /* Surfaces */
+  --color-sidebar: var(--scheme-sidebar);
+  --color-topbar: var(--scheme-sidebar); /* also the thread sidebar */
+  --color-modal: var(--scheme-surface-1);
+  --color-input: var(--scheme-surface-1);
+  --color-reply: var(--scheme-surface-2);
+  --color-tooltip: var(--scheme-surface-4);
+  --color-hover: color-mix(in srgb, var(--scheme-text) 8%, transparent);
+  --color-hover-group: color-mix(in srgb, var(--scheme-text) 14%, transparent);
+  --color-select: var(--scheme-surface-3);
+  --color-row-active: var(--scheme-surface-3);
+
+  /* Accents. The light one only fills backgrounds, so it stays neutral. */
+  --color-accent: var(--scheme-accent);
+  --color-accent-variant: var(--scheme-accent);
+  --color-accent-hover: color-mix(in srgb, var(--scheme-accent) 85%, var(--scheme-text));
+  --color-accent-link: var(--scheme-link);
+  --color-accent-light: var(--scheme-surface-3);
+  --color-on-accent: var(--scheme-bg);
+  --color-text-selection: color-mix(in srgb, var(--scheme-accent) 35%, transparent);
+  --color-focus: var(--scheme-accent);
+
+  /* Status colors */
+  --color-danger: var(--scheme-red);
+  --color-danger-bg: color-mix(in srgb, var(--scheme-red) 15%, var(--scheme-bg));
+  --color-danger-border: color-mix(in srgb, var(--scheme-red) 50%, var(--scheme-bg));
+  --color-warning: var(--scheme-orange);
+  --color-warning-bg: color-mix(in srgb, var(--scheme-orange) 15%, var(--scheme-bg));
+  --color-info: var(--scheme-blue);
+  --color-info-bg: color-mix(in srgb, var(--scheme-blue) 15%, var(--scheme-bg));
+  --color-success: var(--scheme-green);
+  --color-success-bg: var(--scheme-surface-2);
+  --color-thinking: var(--scheme-yellow);
+  --color-thinking-light: var(--scheme-surface-2);
+  --color-thinking-border: var(--scheme-surface-4);
+  --color-steps-bar-cool: var(--scheme-surface-1);
+  --color-steps-bar-warm: var(--scheme-surface-1);
+
+  /* Assistant's fixed colors */
+  --color-yellow: var(--scheme-yellow);
+  --color-purple-300: var(--scheme-subtle);
+  --color-purple-500: var(--scheme-purple);
+  --color-purple-600: var(--scheme-accent);
+  --color-purple-800: var(--scheme-accent);
+  --color-kagi-purple-100: var(--scheme-surface-2);
+  --color-kagi-purple-200: var(--scheme-subtle);
+  --color-kagi-purple-300: var(--scheme-accent);
+  --color-kagi-purple-400: var(--scheme-accent);
+  --color-kagi-purple-500: var(--scheme-accent);
+  --color-kagi-purple-600: var(--scheme-accent);
+  --color-kagi-purple-700: var(--scheme-accent);
+  --color-kagi-purple-800: var(--scheme-accent);
+  --color-red-300: var(--scheme-red);
+  --color-red-600: var(--scheme-red);
+  --color-rose-500: var(--scheme-red);
+  --color-orange-300: var(--scheme-orange);
+  --color-orange-500: var(--scheme-orange);
+  --color-orange-600: var(--scheme-orange);
+  --color-amber-500: var(--scheme-yellow);
+  --color-lime-500: var(--scheme-green);
+  --color-green-300: var(--scheme-green);
+  --color-green-600: var(--scheme-green);
+  --color-emerald-500: var(--scheme-green);
+  --color-teal-500: var(--scheme-aqua);
+  --color-cyan-500: var(--scheme-aqua);
+  --color-sky-500: var(--scheme-blue);
+  --color-blue-300: var(--scheme-blue);
+  --color-blue-600: var(--scheme-blue);
+  --color-indigo-400: var(--scheme-blue);
+  --color-indigo-500: var(--scheme-blue);
+  --color-violet-500: var(--scheme-purple);
+  --color-fuchsia-500: var(--scheme-purple);
+  --color-tier-chat: var(--scheme-blue);
+  --color-tier-lab: var(--scheme-yellow);
+  --color-tier-worker: var(--scheme-aqua);
+  --color-token-output: var(--scheme-purple);
+}
+
+.bg-accent.text-white,
+.bg-accent-variant.text-white {
+  color: var(--scheme-bg);
+}
+
+/* Boxes in the sidebar, so they stand out in schemes where it matches the input color */
+.sidebar {
+  --color-input: var(--scheme-bg);
+  --color-primary-50: var(--scheme-bg);
+}
+
+/* Selected tabs and menu items */
+.bg-accent\/15 {
+  background-color: var(--scheme-surface-3);
+}
+
+.placeholder\:text-primary-200::placeholder,
+.placeholder\:text-primary-300::placeholder {
+  color: var(--scheme-muted);
+}
+
+.bg-tooltip,
+.bg-tooltip :is(.text-white, .text-graphite-200) {
+  color: var(--scheme-text);
+}
+
+/* Citation numbers: neutral behind the accent color */
+.assistant-prose sup > a {
+  background: var(--scheme-surface-2);
+}
+
+.assistant-prose sup > a:hover,
+.assistant-prose sup > a.citation-active {
+  background: var(--scheme-surface-4);
+}
+
+/* Code highlighting, by Pygments token */
+:root:root .codehilite {
+  --ch-hill: var(--scheme-surface-3);
+  --ch-hll: var(--scheme-surface-3);
+  --ch-c: var(--scheme-muted);
+  --ch-ch: var(--scheme-muted);
+  --ch-cm: var(--scheme-muted);
+  --ch-cpf: var(--scheme-muted);
+  --ch-c1: var(--scheme-muted);
+  --ch-cs: var(--scheme-muted);
+  --ch-sd: var(--scheme-muted);
+  --ch-go: var(--scheme-muted);
+  --ch-w: var(--scheme-muted);
+  --ch-k: var(--scheme-red);
+  --ch-kc: var(--scheme-red);
+  --ch-kd: var(--scheme-red);
+  --ch-kn: var(--scheme-red);
+  --ch-kp: var(--scheme-red);
+  --ch-kr: var(--scheme-red);
+  --ch-nt: var(--scheme-red);
+  --ch-ow: var(--scheme-red);
+  --ch-err: var(--scheme-red);
+  --ch-err-b: var(--scheme-red);
+  --ch-gr: var(--scheme-red);
+  --ch-gd: var(--scheme-red);
+  --ch-gt: var(--scheme-red);
+  --ch-kt: var(--scheme-yellow);
+  --ch-nc: var(--scheme-yellow);
+  --ch-nn: var(--scheme-yellow);
+  --ch-no: var(--scheme-yellow);
+  --ch-gu: var(--scheme-yellow);
+  --ch-o: var(--scheme-orange);
+  --ch-p: var(--scheme-orange);
+  --ch-cp: var(--scheme-orange);
+  --ch-nl: var(--scheme-orange);
+  --ch-esc: var(--scheme-orange);
+  --ch-se: var(--scheme-orange);
+  --ch-si: var(--scheme-orange);
+  --ch-ni: var(--scheme-orange);
+  --ch-s: var(--scheme-green);
+  --ch-sa: var(--scheme-green);
+  --ch-sb: var(--scheme-green);
+  --ch-sc: var(--scheme-green);
+  --ch-dl: var(--scheme-green);
+  --ch-s2: var(--scheme-green);
+  --ch-sh: var(--scheme-green);
+  --ch-sx: var(--scheme-green);
+  --ch-s1: var(--scheme-green);
+  --ch-ss: var(--scheme-green);
+  --ch-nf: var(--scheme-green);
+  --ch-fm: var(--scheme-green);
+  --ch-gi: var(--scheme-green);
+  --ch-gh: var(--scheme-green);
+  --ch-na: var(--scheme-aqua);
+  --ch-nd: var(--scheme-aqua);
+  --ch-bp: var(--scheme-aqua);
+  --ch-sr: var(--scheme-aqua);
+  --ch-m: var(--scheme-purple);
+  --ch-mb: var(--scheme-purple);
+  --ch-mf: var(--scheme-purple);
+  --ch-mh: var(--scheme-purple);
+  --ch-mi: var(--scheme-purple);
+  --ch-mo: var(--scheme-purple);
+  --ch-il: var(--scheme-purple);
+  --ch-ld: var(--scheme-purple);
+  --ch-l: var(--scheme-purple);
+  --ch-nb: var(--scheme-blue);
+  --ch-nv: var(--scheme-blue);
+  --ch-vc: var(--scheme-blue);
+  --ch-vg: var(--scheme-blue);
+  --ch-vi: var(--scheme-blue);
+  --ch-vm: var(--scheme-blue);
+  --ch-ne: var(--scheme-blue);
+  --ch-g: var(--scheme-text);
+  --ch-ge: var(--scheme-text);
+  --ch-gs: var(--scheme-text);
+  --ch-gp: var(--scheme-text);
+  --ch-n: var(--scheme-text);
+  --ch-nx: var(--scheme-text);
+  --ch-py: var(--scheme-text);
+  --ch-x: var(--scheme-text);
+}
+}

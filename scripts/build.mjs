@@ -10,13 +10,22 @@ import usercss from "usercss-meta";
 
 const VERSION = "2026.12.25";
 const REPO = "https://github.com/cozy-isaac/kagi-themes";
-const LIMIT = 40_000; // characters Kagi's Custom CSS box accepts
 const DEFAULTS = { light: "everforest_light_medium", dark: "everforest_dark_medium" };
 const SITES = {
-  // Other Kagi products share the kagi.com address but not these styles.
   search: {
     title: "Kagi Search",
+    // Other Kagi products share the kagi.com address but not these styles.
     match: String.raw`https://kagi\\.com/(?!(assistant|maps|news|smallweb|translate)\\b).*`,
+    // Kagi's theme classes. The "conditional" ones follow the system.
+    dark: ":is(.theme_dark, .theme_moon_dark)",
+    systemDark: ":is(.theme_dark_conditional, .theme_moon_dark_conditional)",
+    limit: 40_000, // characters its Custom CSS box accepts
+  },
+  assistant: {
+    title: "Kagi Assistant",
+    match: String.raw`https://(assistant\\.kagi\\.com|kagi\\.com/assistant)(/.*|\\?.*|#.*)?`,
+    dark: '[data-theme="dark"]',
+    limit: 20_000,
   },
 };
 
@@ -41,20 +50,20 @@ for (const { id, variants } of schemes) {
   }
 }
 
-// Kagi's theme classes. Light is the fallback; the "conditional" ones follow the system.
-const blocks = (light, dark) => `:root {
-${light}
-}
-
-:root:is(.theme_dark, .theme_moon_dark) {
-${dark}
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:is(.theme_dark_conditional, .theme_moon_dark_conditional) {
-${dark.replace(/^/gm, "  ")}
+// Light is the fallback.
+const blocks = ({ dark, systemDark }, lightRules, darkRules) =>
+  [
+    `:root {\n${lightRules}\n}`,
+    `:root${dark} {\n${darkRules}\n}`,
+    systemDark &&
+      `@media (prefers-color-scheme: dark) {
+  :root${systemDark} {
+${darkRules.replace(/^/gm, "  ")}
   }
-}`;
+}`,
+  ]
+    .filter(Boolean)
+    .join("\n\n");
 const variables = (colors) =>
   Object.entries(colors)
     .map(([role, color]) => `  --scheme-${role}: ${color};`)
@@ -71,8 +80,9 @@ function output(path, content) {
   console.log(`${path} (${content.length} characters)`);
 }
 
-for (const [site, { title, match }] of Object.entries(SITES)) {
-  const mapping = read(`sites/${site}.css`).trim();
+for (const [site, options] of Object.entries(SITES)) {
+  const { title, match, limit } = options;
+  const mapping = `${read(`sites/${site}.css`).trim()}\n\n${read("sites/shared/code.css").trim()}`;
   const used = new Set([...mapping.matchAll(/var\(--scheme-([\w-]+)/g)].map((m) => m[1]));
   for (const role of used)
     if (!roles.includes(role)) problems.push(`sites/${site}.css: unknown role ${role}`);
@@ -84,12 +94,12 @@ for (const [site, { title, match }] of Object.entries(SITES)) {
  * Colors: ${scheme.source} (${scheme.license})
  */
 
-${blocks(variables(scheme.variants[light].colors), variables(scheme.variants[dark].colors))}
+${blocks(options, variables(scheme.variants[light].colors), variables(scheme.variants[dark].colors))}
 
 ${mapping}
 `;
-      if (css.length > LIMIT)
-        problems.push(`${site}/${scheme.id}-${pair}: over ${LIMIT} characters`);
+      if (css.length > limit)
+        problems.push(`${site}/${scheme.id}-${pair}: over ${limit} characters`);
       output(`css/${site}/${scheme.id}-${pair}.css`, css);
     }
   }
@@ -135,7 +145,7 @@ ${variants.map((v) => `  @${v.key}: {\n${variables(v.colors).replace(/^/gm, "  "
 }
 
 @-moz-document regexp("${match}") {
-${blocks("  #scheme(@lightTheme);", "  #scheme(@darkTheme);")}
+${blocks(options, "  #scheme(@lightTheme);", "  #scheme(@darkTheme);")}
 
 ${mapping}
 }

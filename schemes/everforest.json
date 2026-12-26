@@ -23,6 +23,7 @@
       "mode": "light",
       "colors": {
         "bg": "#f3ead3",
+        "sidebar": "#e5dfc5",
         "surface-1": "#eae4ca",
         "surface-2": "#e5dfc5",
         "surface-3": "#ddd8be",
@@ -48,6 +49,7 @@
       "mode": "light",
       "colors": {
         "bg": "#fdf6e3",
+        "sidebar": "#efebd4",
         "surface-1": "#f4f0d9",
         "surface-2": "#efebd4",
         "surface-3": "#e6e2cc",
@@ -73,6 +75,7 @@
       "mode": "light",
       "colors": {
         "bg": "#fffbef",
+        "sidebar": "#f2efdf",
         "surface-1": "#f8f5e4",
         "surface-2": "#f2efdf",
         "surface-3": "#edeada",
@@ -98,6 +101,7 @@
       "mode": "dark",
       "colors": {
         "bg": "#333c43",
+        "sidebar": "#293136",
         "surface-1": "#3a464c",
         "surface-2": "#434f55",
         "surface-3": "#4d5960",
@@ -123,6 +127,7 @@
       "mode": "dark",
       "colors": {
         "bg": "#2d353b",
+        "sidebar": "#232a2e",
         "surface-1": "#343f44",
         "surface-2": "#3d484d",
         "surface-3": "#475258",
@@ -148,6 +153,7 @@
       "mode": "dark",
       "colors": {
         "bg": "#272e33",
+        "sidebar": "#1e2326",
         "surface-1": "#2e383c",
         "surface-2": "#374145",
         "surface-3": "#414b50",

@@ -19,6 +19,7 @@
 @schemes: {
   @catppuccin_latte: {
     --scheme-bg: #eff1f5;
+    --scheme-sidebar: #e6e9ef;
     --scheme-surface-1: #e6e9ef;
     --scheme-surface-2: #dce0e8;
     --scheme-surface-3: #ccd0da;
@@ -40,6 +41,7 @@
   }
   @catppuccin_frappe: {
     --scheme-bg: #303446;
+    --scheme-sidebar: #292c3c;
     --scheme-surface-1: #414559;
     --scheme-surface-2: #51576d;
     --scheme-surface-3: #51576d;
@@ -61,6 +63,7 @@
   }
   @catppuccin_macchiato: {
     --scheme-bg: #24273a;
+    --scheme-sidebar: #1e2030;
     --scheme-surface-1: #363a4f;
     --scheme-surface-2: #494d64;
     --scheme-surface-3: #494d64;
@@ -82,6 +85,7 @@
   }
   @catppuccin_mocha: {
     --scheme-bg: #1e1e2e;
+    --scheme-sidebar: #181825;
     --scheme-surface-1: #313244;
     --scheme-surface-2: #45475a;
     --scheme-surface-3: #45475a;
@@ -103,6 +107,7 @@
   }
   @everforest_light_soft: {
     --scheme-bg: #f3ead3;
+    --scheme-sidebar: #e5dfc5;
     --scheme-surface-1: #eae4ca;
     --scheme-surface-2: #e5dfc5;
     --scheme-surface-3: #ddd8be;
@@ -124,6 +129,7 @@
   }
   @everforest_light_medium: {
     --scheme-bg: #fdf6e3;
+    --scheme-sidebar: #efebd4;
     --scheme-surface-1: #f4f0d9;
     --scheme-surface-2: #efebd4;
     --scheme-surface-3: #e6e2cc;
@@ -145,6 +151,7 @@
   }
   @everforest_light_hard: {
     --scheme-bg: #fffbef;
+    --scheme-sidebar: #f2efdf;
     --scheme-surface-1: #f8f5e4;
     --scheme-surface-2: #f2efdf;
     --scheme-surface-3: #edeada;
@@ -166,6 +173,7 @@
   }
   @everforest_dark_soft: {
     --scheme-bg: #333c43;
+    --scheme-sidebar: #293136;
     --scheme-surface-1: #3a464c;
     --scheme-surface-2: #434f55;
     --scheme-surface-3: #4d5960;
@@ -187,6 +195,7 @@
   }
   @everforest_dark_medium: {
     --scheme-bg: #2d353b;
+    --scheme-sidebar: #232a2e;
     --scheme-surface-1: #343f44;
     --scheme-surface-2: #3d484d;
     --scheme-surface-3: #475258;
@@ -208,6 +217,7 @@
   }
   @everforest_dark_hard: {
     --scheme-bg: #272e33;
+    --scheme-sidebar: #1e2326;
     --scheme-surface-1: #2e383c;
     --scheme-surface-2: #374145;
     --scheme-surface-3: #414b50;
@@ -229,6 +239,7 @@
   }
   @gruvbox_light_soft: {
     --scheme-bg: #f2e5bc;
+    --scheme-sidebar: #ebdbb2;
     --scheme-surface-1: #ebdbb2;
     --scheme-surface-2: #d5c4a1;
     --scheme-surface-3: #d5c4a1;
@@ -250,6 +261,7 @@
   }
   @gruvbox_light_medium: {
     --scheme-bg: #fbf1c7;
+    --scheme-sidebar: #f2e5bc;
     --scheme-surface-1: #f2e5bc;
     --scheme-surface-2: #ebdbb2;
     --scheme-surface-3: #d5c4a1;
@@ -271,6 +283,7 @@
   }
   @gruvbox_light_hard: {
     --scheme-bg: #f9f5d7;
+    --scheme-sidebar: #f2e5bc;
     --scheme-surface-1: #f2e5bc;
     --scheme-surface-2: #ebdbb2;
     --scheme-surface-3: #d5c4a1;
@@ -292,6 +305,7 @@
   }
   @gruvbox_dark_soft: {
     --scheme-bg: #32302f;
+    --scheme-sidebar: #282828;
     --scheme-surface-1: #3c3836;
     --scheme-surface-2: #504945;
     --scheme-surface-3: #504945;
@@ -313,6 +327,7 @@
   }
   @gruvbox_dark_medium: {
     --scheme-bg: #282828;
+    --scheme-sidebar: #1d2021;
     --scheme-surface-1: #32302f;
     --scheme-surface-2: #3c3836;
     --scheme-surface-3: #504945;
@@ -334,6 +349,7 @@
   }
   @gruvbox_dark_hard: {
     --scheme-bg: #1d2021;
+    --scheme-sidebar: #282828;
     --scheme-surface-1: #282828;
     --scheme-surface-2: #3c3836;
     --scheme-surface-3: #504945;
@@ -514,6 +530,67 @@
   --code-p: var(--scheme-text);
 }
 
+::selection {
+  color: var(--scheme-bg);
+  background-color: var(--scheme-accent);
+}
+
+/* Colors Kagi sets without a variable */
+.k_ui_toggle_switch input:checked ~ .k_ui_toggle_switch_bar::after {
+  background-color: var(--scheme-bg);
+}
+
+.btn.--purple-900,
+.btn.--danger,
+.btn.--yellow {
+  color: var(--scheme-bg);
+}
+
+.__sri_more_menu .more-menu-subscribe {
+  color: var(--scheme-text);
+  background-color: var(--scheme-surface-3);
+}
+
+/* The keyboard shortcuts window is always dark in Kagi's own themes */
+.k-ui-modal.__dark {
+  color: var(--scheme-text);
+  background-color: var(--scheme-surface-1);
+}
+
+#help_modal a {
+  color: var(--scheme-link);
+}
+
+.k_ui_toast_header i,
+.k_ui_toast_header i.alert {
+  color: var(--scheme-orange);
+}
+
+.k_ui_toast_header i.success {
+  color: var(--scheme-green);
+}
+
+#amenities_widget .open {
+  color: var(--scheme-green);
+}
+
+#amenities_widget .closed {
+  color: var(--scheme-red);
+}
+
+#amenities_widget .amenities_stars,
+#inline_map .inline_map_stars {
+  color: var(--scheme-yellow);
+}
+
+.__sri-rating-stars::before {
+  background-image: linear-gradient(
+    90deg,
+    var(--scheme-yellow) var(--percent),
+    var(--rating-star_background) var(--percent)
+  );
+}
+
 /* Code highlighting, by Pygments token */
 :root:root .codehilite {
   --ch-hill: var(--scheme-surface-3);
@@ -595,66 +672,5 @@
   --ch-nx: var(--scheme-text);
   --ch-py: var(--scheme-text);
   --ch-x: var(--scheme-text);
-}
-
-::selection {
-  color: var(--scheme-bg);
-  background-color: var(--scheme-accent);
-}
-
-/* Colors Kagi sets without a variable */
-.k_ui_toggle_switch input:checked ~ .k_ui_toggle_switch_bar::after {
-  background-color: var(--scheme-bg);
-}
-
-.btn.--purple-900,
-.btn.--danger,
-.btn.--yellow {
-  color: var(--scheme-bg);
-}
-
-.__sri_more_menu .more-menu-subscribe {
-  color: var(--scheme-text);
-  background-color: var(--scheme-surface-3);
-}
-
-/* The keyboard shortcuts window is always dark in Kagi's own themes */
-.k-ui-modal.__dark {
-  color: var(--scheme-text);
-  background-color: var(--scheme-surface-1);
-}
-
-#help_modal a {
-  color: var(--scheme-link);
-}
-
-.k_ui_toast_header i,
-.k_ui_toast_header i.alert {
-  color: var(--scheme-orange);
-}
-
-.k_ui_toast_header i.success {
-  color: var(--scheme-green);
-}
-
-#amenities_widget .open {
-  color: var(--scheme-green);
-}
-
-#amenities_widget .closed {
-  color: var(--scheme-red);
-}
-
-#amenities_widget .amenities_stars,
-#inline_map .inline_map_stars {
-  color: var(--scheme-yellow);
-}
-
-.__sri-rating-stars::before {
-  background-image: linear-gradient(
-    90deg,
-    var(--scheme-yellow) var(--percent),
-    var(--rating-star_background) var(--percent)
-  );
 }
 }
