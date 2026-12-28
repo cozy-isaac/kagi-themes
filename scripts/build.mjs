@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 import less from "less";
 import usercss from "usercss-meta";
 
-const VERSION = "2026.12.26";
+const VERSION = "2026.12.27";
 const REPO = "https://github.com/cozy-isaac/kagi-themes";
 const DEFAULTS = { light: "everforest_light_medium", dark: "everforest_dark_medium" };
 const SITES = {

@@ -42,9 +42,9 @@ Updates itself, and lets you pick any scheme for light and for dark.
 2. Install [Kagi Search Themes](https://github.com/cozy-isaac/kagi-themes/raw/main/stylus/search.user.less), [Kagi Assistant Themes](https://github.com/cozy-isaac/kagi-themes/raw/main/stylus/assistant.user.less) or both.
 3. Choose your schemes in each style's settings.
 
-## Known gaps
+## Something look wrong?
 
-In Search, the full-screen image viewer keeps Kagi's own dark colors. If you find something else that's unstyled or hard to read, please [open an issue](https://github.com/cozy-isaac/kagi-themes/issues).
+Kagi changes over time, and not every widget has been checked. If you find something that's unstyled or hard to read, please [open an issue](https://github.com/cozy-isaac/kagi-themes/issues).
 
 ## Add a color scheme
 

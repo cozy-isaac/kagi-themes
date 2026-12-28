@@ -2,7 +2,7 @@
 @name Kagi Search Themes
 @namespace github.com/cozy-isaac/kagi-themes/search
 @homepageURL https://github.com/cozy-isaac/kagi-themes
-@version 2026.12.26
+@version 2026.12.27
 @updateURL https://github.com/cozy-isaac/kagi-themes/raw/main/stylus/search.user.less
 @supportURL https://github.com/cozy-isaac/kagi-themes/issues
 @description Color schemes from Vim, terminals and Linux desktops, for Kagi Search
@@ -787,6 +787,96 @@
     var(--scheme-yellow) var(--percent),
     var(--rating-star_background) var(--percent)
   );
+}
+
+/* Full-screen image viewer, which is always dark in Kagi's own themes */
+._0_img-results .item,
+.image-unavailable {
+  color: var(--scheme-text);
+  background-color: var(--scheme-surface-2);
+}
+
+.image-preview-wrapper {
+  background-color: var(--scheme-bg);
+}
+
+.image-preview-wrapper .image-preview-close-button {
+  color: var(--scheme-text);
+}
+
+.image-preview-wrapper .image-preview-footer {
+  background-color: var(--scheme-surface-1) !important;
+  border-top-color: var(--scheme-surface-3);
+}
+
+.image-preview-wrapper .image-preview-footer .image-preview-info-header #PreviewImageTitle {
+  color: var(--scheme-text);
+}
+
+.image-preview-wrapper .image-preview-footer .image-preview-info-header > .image-preview-links {
+  color: var(--scheme-subtle);
+}
+
+.image-preview-wrapper .image-preview-footer .image-preview-info-header > .image-preview-links a {
+  color: var(--scheme-link);
+}
+
+.image-preview-wrapper
+  .image-preview-footer
+  .image-preview-info-footer-buttons
+  #PreviewImageViewImageBtn {
+  color: var(--scheme-bg);
+  background: var(--scheme-accent);
+}
+
+.image-preview-wrapper
+  .image-preview-footer
+  .image-preview-info-footer-buttons
+  #PreviewImageDownloadImageBtn {
+  color: var(--scheme-text);
+  border-color: var(--scheme-muted);
+}
+
+.image-preview-wrapper
+  .image-preview-footer
+  .image-preview-info-footer-buttons
+  #PreviewImageViewPageBtn {
+  color: var(--scheme-text);
+}
+
+.image-preview-wrapper .image-preview-footer .image-preview-info-body {
+  background-color: var(--scheme-bg);
+}
+
+.image-preview-wrapper .image-preview-footer .image-preview-info-body .ranked-icon {
+  background-color: var(--scheme-surface-2);
+}
+
+.image-preview-wrapper .image-preview-footer .image-preview-info-body .ranked-icon > svg,
+.image-preview-wrapper
+  .image-preview-footer
+  .image-preview-info-body
+  .image-preview-info-item
+  .image-preview-info-item__data {
+  color: var(--scheme-text);
+}
+
+.image-preview-wrapper
+  .image-preview-footer
+  .image-preview-info-body
+  .image-preview-info-item
+  .image-preview-info-item__title {
+  color: var(--scheme-subtle);
+}
+
+.image_preview_arrows_box button,
+.image_preview_arrows_box button:hover {
+  color: var(--scheme-text);
+  background-color: var(--scheme-surface-3);
+}
+
+.image_preview_arrows_box button:hover {
+  background-color: var(--scheme-surface-4);
 }
 
 /* Code highlighting, by Pygments token */
