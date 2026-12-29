@@ -1,0 +1,95 @@
+{
+  "name": "Kanagawa",
+  "source": "https://github.com/rebelot/kanagawa.nvim",
+  "license": "MIT",
+  "pairs": {
+    "wave": {
+      "light": "lotus",
+      "dark": "wave"
+    },
+    "dragon": {
+      "light": "lotus",
+      "dark": "dragon"
+    }
+  },
+  "variants": {
+    "lotus": {
+      "name": "Lotus",
+      "mode": "light",
+      "colors": {
+        "bg": "#f2ecbc",
+        "sidebar": "#e5ddb0",
+        "surface-1": "#e5ddb0",
+        "surface-2": "#e5ddb0",
+        "surface-3": "#dcd5ac",
+        "surface-4": "#d5cea3",
+        "faint": "#8a8980",
+        "muted": "#8a8980",
+        "subtle": "#716e61",
+        "text": "#545464",
+        "accent": "#4d699b",
+        "link": "#4d699b",
+        "visited": "#624c83",
+        "red": "#c84053",
+        "orange": "#cc6d00",
+        "yellow": "#77713f",
+        "green": "#6f894e",
+        "aqua": "#597b75",
+        "blue": "#4d699b",
+        "purple": "#624c83"
+      }
+    },
+    "wave": {
+      "name": "Wave",
+      "mode": "dark",
+      "colors": {
+        "bg": "#1f1f28",
+        "sidebar": "#16161d",
+        "surface-1": "#2a2a37",
+        "surface-2": "#2a2a37",
+        "surface-3": "#363646",
+        "surface-4": "#54546d",
+        "faint": "#727169",
+        "muted": "#938aa9",
+        "subtle": "#c8c093",
+        "text": "#dcd7ba",
+        "accent": "#7e9cd8",
+        "link": "#7e9cd8",
+        "visited": "#957fb8",
+        "red": "#e46876",
+        "orange": "#ffa066",
+        "yellow": "#e6c384",
+        "green": "#98bb6c",
+        "aqua": "#68ad99",
+        "blue": "#7e9cd8",
+        "purple": "#957fb8"
+      }
+    },
+    "dragon": {
+      "name": "Dragon",
+      "mode": "dark",
+      "colors": {
+        "bg": "#181616",
+        "sidebar": "#0d0c0c",
+        "surface-1": "#282727",
+        "surface-2": "#282727",
+        "surface-3": "#393836",
+        "surface-4": "#625e5a",
+        "faint": "#737c73",
+        "muted": "#7a8382",
+        "subtle": "#a6a69c",
+        "text": "#c5c9c5",
+        "accent": "#8ba4b0",
+        "link": "#8ba4b0",
+        "visited": "#a292a3",
+        "red": "#c4746e",
+        "orange": "#b6927b",
+        "yellow": "#c4b28a",
+        "green": "#87a987",
+        "aqua": "#8ea4a2",
+        "blue": "#8ba4b0",
+        "purple": "#a292a3"
+      }
+    }
+  }
+}

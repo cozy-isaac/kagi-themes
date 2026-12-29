@@ -1,5 +1,5 @@
 // Combines sites/ and schemes/ into:
-//   css/<site>/<scheme>-<pair>.css  to paste into Kagi's Custom CSS box
+//   css/<site>/<scheme>-<pair>.css  to paste into Kagi's Custom CSS box, where a site has one
 //   stylus/<site>.user.less         to install with Stylus, with every scheme in its settings
 // With --check, only reports problems and files that are out of date.
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
@@ -8,12 +8,13 @@ import { fileURLToPath } from "node:url";
 import less from "less";
 import usercss from "usercss-meta";
 
-const VERSION = "2026.12.27";
+const VERSION = "2026.12.28.1";
 const REPO = "https://github.com/cozy-isaac/kagi-themes";
 const DEFAULTS = { light: "everforest_light_medium", dark: "everforest_dark_medium" };
 const SITES = {
   search: {
     title: "Kagi Search",
+    files: ["search.css", "shared/code.css"],
     // Other Kagi products share the kagi.com address but not these styles.
     match: String.raw`https://kagi\\.com/(?!(assistant|maps|news|smallweb|translate)\\b).*`,
     // Kagi's theme classes. The "conditional" ones follow the system.
@@ -23,9 +24,22 @@ const SITES = {
   },
   assistant: {
     title: "Kagi Assistant",
+    files: ["assistant.css", "shared/code.css"],
     match: String.raw`https://(assistant\\.kagi\\.com|kagi\\.com/assistant)(/.*|\\?.*|#.*)?`,
     dark: '[data-theme="dark"]',
     limit: 20_000,
+  },
+  news: {
+    title: "Kagi News",
+    files: ["shared/tailwind.less", "news.less"],
+    match: String.raw`https://(news|kite)\\.kagi\\.com(/.*|\\?.*|#.*)?`,
+    dark: ".dark",
+  },
+  translate: {
+    title: "Kagi Translate",
+    files: ["shared/tailwind.less", "translate.less"],
+    match: String.raw`https://translate\\.kagi\\.com(/.*|\\?.*|#.*)?`,
+    dark: ".dark",
   },
 };
 
@@ -81,13 +95,14 @@ function output(path, content) {
 }
 
 for (const [site, options] of Object.entries(SITES)) {
-  const { title, match, limit } = options;
-  const mapping = `${read(`sites/${site}.css`).trim()}\n\n${read("sites/shared/code.css").trim()}`;
+  const { title, files, match, limit } = options;
+  const mapping = files.map((file) => read(`sites/${file}`).trim()).join("\n\n");
   const used = new Set([...mapping.matchAll(/var\(--scheme-([\w-]+)/g)].map((m) => m[1]));
   for (const role of used)
-    if (!roles.includes(role)) problems.push(`sites/${site}.css: unknown role ${role}`);
+    if (!roles.includes(role)) problems.push(`sites/${files.join(", ")}: unknown role ${role}`);
 
-  for (const scheme of schemes) {
+  // Without a limit there's no Custom CSS box to paste into.
+  for (const scheme of limit ? schemes : []) {
     for (const [pair, { light, dark }] of Object.entries(scheme.pairs)) {
       const css = `/* ${scheme.name} for ${title}: ${scheme.variants[light].name} and ${scheme.variants[dark].name}
  * ${REPO}
@@ -135,7 +150,7 @@ ${mapping}
 @var select darkTheme "When Kagi is dark" [${select("dark")}]
 ==/UserStyle== */
 
-/* Generated file: edit sites/${site}.css or schemes/ instead. */
+/* Generated file: edit sites/ or schemes/ instead. */
 
 @schemes: {
 ${variants.map((v) => `  @${v.key}: {\n${variables(v.colors).replace(/^/gm, "  ")}\n  }`).join("\n")}

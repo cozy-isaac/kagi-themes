@@ -7,6 +7,7 @@ The color palettes come from these projects.
 - **[Catppuccin](https://github.com/catppuccin/palette)**: Copyright (c) 2021 Catppuccin
 - **[Everforest](https://github.com/sainnhe/everforest)**: Copyright (c) 2019 sainnhe
 - **[Gruvbox](https://github.com/morhetz/gruvbox)**: by morhetz, licensed as MIT/X11 in its README, which has no separate copyright notice
+- **[Kanagawa](https://github.com/rebelot/kanagawa.nvim)**: Copyright (c) 2021 Tommaso Laurenzi
 - **[Nord](https://github.com/nordtheme/nord)**: Copyright (c) 2016-present Sven Greb <development@svengreb.de> (https://www.svengreb.de)
 - **[Rosé Pine](https://github.com/rose-pine/palette)**: Copyright (c) mvllow
 

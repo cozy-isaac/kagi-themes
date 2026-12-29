@@ -1,0 +1,297 @@
+/* Color variables that Kagi News and Translate share. The doubled :root makes these win over
+   the sites' own themes. */
+.shades(@prefix, @roles) {
+  each(@roles, {
+    --color-@{prefix}-@{key}: ~"var(--scheme-@{value})";
+  });
+}
+
+/* Backgrounds, borders and text in one hue. Pale shades are backgrounds in light, dark shades are
+   backgrounds in dark. */
+.hue(@names, @role) {
+  each(@names, {
+    each(range(4, 9), .(@n) {
+      --color-@{value}-@{n}00: ~"var(--scheme-@{role})";
+    });
+    --color-@{value}-50: ~"color-mix(in srgb, var(--scheme-@{role}) 10%, var(--scheme-bg))";
+    --color-@{value}-100: ~"color-mix(in srgb, var(--scheme-@{role}) 15%, var(--scheme-bg))";
+    --color-@{value}-200: ~"color-mix(in srgb, var(--scheme-@{role}) 30%, var(--scheme-bg))";
+    --color-@{value}-300: ~"color-mix(in srgb, var(--scheme-@{role}) 55%, var(--scheme-bg))";
+    --color-@{value}-950: ~"var(--scheme-@{role})";
+  });
+}
+/* Dark shades are only text in light, so they get closer to the text color. */
+.hue-light(@names, @role) {
+  each(@names, {
+    --color-@{value}-600: ~"color-mix(in srgb, var(--scheme-@{role}) 75%, var(--scheme-text))";
+    --color-@{value}-700: ~"color-mix(in srgb, var(--scheme-@{role}) 60%, var(--scheme-text))";
+    --color-@{value}-800: ~"color-mix(in srgb, var(--scheme-@{role}) 60%, var(--scheme-text))";
+    --color-@{value}-900: ~"color-mix(in srgb, var(--scheme-@{role}) 60%, var(--scheme-text))";
+    --color-@{value}-950: ~"color-mix(in srgb, var(--scheme-@{role}) 60%, var(--scheme-text))";
+  });
+}
+.hue-dark(@names, @role) {
+  each(@names, {
+    --color-@{value}-50: ~"var(--scheme-@{role})";
+    --color-@{value}-100: ~"var(--scheme-@{role})";
+    --color-@{value}-200: ~"var(--scheme-@{role})";
+    --color-@{value}-300: ~"var(--scheme-@{role})";
+    --color-@{value}-800: ~"color-mix(in srgb, var(--scheme-@{role}) 35%, var(--scheme-bg))";
+    --color-@{value}-900: ~"color-mix(in srgb, var(--scheme-@{role}) 25%, var(--scheme-bg))";
+    --color-@{value}-950: ~"color-mix(in srgb, var(--scheme-@{role}) 15%, var(--scheme-bg))";
+  });
+}
+
+/* Greens and the accent color keep neutral backgrounds, because green on green looks washed out. */
+@neutral-light: {
+  50: surface-1;
+  100: surface-2;
+  200: surface-3;
+  300: surface-4;
+};
+@neutral-dark: {
+  800: surface-3;
+  900: surface-2;
+  950: surface-1;
+};
+
+:root:root {
+  .shades(primary, {
+    25: surface-1; 50: surface-1; 70: surface-2; 100: surface-3; 200: surface-4; 300: faint; 500: muted; 600: subtle; 700: text; 800: text; 850: text; 900: text; 950: text;
+  });
+  --color-primary: var(--scheme-text);
+  each(primary graphite gray zinc slate, {
+    --color-@{value}-400: ~"color-mix(in srgb, var(--scheme-muted), var(--scheme-subtle))";
+  });
+
+  /* Surfaces */
+  --color-app-bg: var(--scheme-bg);
+  --color-modal-bg: var(--scheme-surface-1);
+  --color-input-bg: var(--scheme-surface-1);
+  --color-tooltip-bg: var(--scheme-surface-4);
+  --color-dark-bg: var(--scheme-bg);
+  --color-dark-text: var(--scheme-text);
+  --color-general-hover-states: color-mix(in srgb, var(--scheme-text) 10%, transparent);
+
+  /* Accents */
+  --color-accent-links: var(--scheme-link);
+  --color-accent-purple: var(--scheme-accent);
+  --color-on-accent: var(--scheme-bg);
+  --color-header: var(--scheme-accent);
+  --color-focus: var(--scheme-accent);
+  --color-focus-ring: var(--scheme-accent);
+  --color-focus-offset: var(--scheme-bg);
+  --highlight-color: color-mix(in srgb, var(--scheme-yellow) 35%, transparent);
+  --selection-color: color-mix(in srgb, var(--scheme-accent) 35%, transparent);
+
+  /* Status colors */
+  --color-yellow: var(--scheme-yellow);
+  --color-blue: var(--scheme-blue);
+  --color-info: var(--scheme-blue);
+  --color-info-soft: var(--scheme-blue);
+  --color-accent-info: var(--scheme-blue);
+  --color-accent-info-surface: var(--scheme-surface-2);
+  --color-warning: var(--scheme-orange);
+  --color-accent-warning: var(--scheme-orange);
+  --color-danger: var(--scheme-red);
+  --color-accent-alert: var(--scheme-red);
+  --color-success: var(--scheme-green);
+  --color-accent-success: var(--scheme-green);
+
+  /* Fixed colors */
+  .hue(red rose, red);
+  .hue(orange, orange);
+  .hue(amber yellow, yellow);
+  .hue(green emerald, green);
+  .hue(teal cyan, aqua);
+  .hue(sky blue indigo, blue);
+  .hue(violet pink, purple);
+  .hue(purple, accent);
+
+  /* Loading placeholders */
+  --skeleton-start: var(--scheme-surface-2);
+  --skeleton-middle: var(--scheme-surface-3);
+  --skeleton-end: var(--scheme-surface-1);
+}
+
+:root:root:not(.dark) {
+  --color-on-yellow: color-mix(in srgb, var(--scheme-text) 20%, black);
+  --color-white: var(--scheme-bg);
+  --color-black: var(--scheme-text);
+  each(graphite gray zinc slate, {
+    .shades(@value, {
+      25: surface-1; 50: surface-1; 70: surface-2; 100: surface-2; 200: surface-3; 300: surface-4; 500: muted; 600: subtle; 700: text; 800: text; 850: text; 900: text; 950: text;
+      1000: text;
+    });
+  });
+  .hue-light(red rose, red);
+  .hue-light(orange, orange);
+  .hue-light(amber yellow, yellow);
+  .hue-light(green emerald, green);
+  .hue-light(teal cyan, aqua);
+  .hue-light(sky blue indigo, blue);
+  .hue-light(violet pink, purple);
+  .hue-light(purple, accent);
+  --color-purple-600: var(--scheme-accent); /* also button colors */
+  --color-purple-700: var(--scheme-accent);
+  each(green emerald teal cyan purple, {
+    .shades(@value, @neutral-light);
+  });
+}
+
+:root:root.dark {
+  --color-on-yellow: var(--scheme-bg);
+  --color-white: var(--scheme-text);
+  each(graphite gray zinc slate, {
+    .shades(@value, {
+      25: text; 50: text; 70: text; 100: text; 200: text; 300: subtle; 400: muted; 500: faint;
+      600: surface-4; 700: surface-3; 800: surface-2; 850: surface-2; 900: surface-1; 950: bg;
+      1000: sidebar;
+    });
+  });
+  .hue-dark(red rose, red);
+  .hue-dark(orange, orange);
+  .hue-dark(amber yellow, yellow);
+  .hue-dark(green emerald, green);
+  .hue-dark(teal cyan, aqua);
+  .hue-dark(sky blue indigo, blue);
+  .hue-dark(violet pink, purple);
+  .hue-dark(purple, accent);
+  each(green emerald teal cyan purple, {
+    .shades(@value, @neutral-dark);
+  });
+}
+
+/* Text on filled buttons and badges */
+.fill(@names) {
+  each(@names, {
+    each(400 500 600 700, .(@shade) {
+      .bg-@{value}-@{shade}.text-white,
+      .bg-@{value}-@{shade}\/85.text-white,
+      .bg-@{value}-@{shade}\/90.text-white {
+        color: var(--scheme-bg);
+      }
+    });
+  });
+}
+.fill(purple red orange amber yellow green emerald blue indigo cyan sky teal violet pink rose);
+
+/* Buttons that turn dark on hover */
+.dark .text-white[class*="dark:hover:bg-"][class*="-800"]:hover {
+  color: var(--scheme-text);
+}
+
+.text-white:is(
+  .bg-accent-links,
+  .bg-accent-purple,
+  .bg-accent-alert,
+  .bg-accent-success,
+  .bg-success,
+  .bg-accent-info,
+  .bg-header,
+  [class~="bg-[var(--color-header)]"]
+) {
+  color: var(--scheme-bg);
+}
+
+:is(.text-black, .text-graphite-1000):is(.bg-yellow, .bg-yellow-400, .bg-amber-400, .bg-amber-500),
+.bg-amber-400.text-amber-900 {
+  color: var(--color-on-yellow);
+}
+
+.bg-tooltip-bg,
+.bg-tooltip-bg :not(svg *) {
+  color: var(--scheme-text);
+}
+
+/* Pale boxes that stay light in Kagi's dark theme */
+.pale(@names, @role) {
+  each(@names, {
+    .dark :is(.bg-@{value}-50, .bg-@{value}-100):not([class*="dark:bg-"]) {
+      background-color: ~"color-mix(in srgb, var(--scheme-@{role}) 15%, var(--scheme-bg))";
+
+      &:is(.text-@{value}-800, .text-@{value}-900) {
+        color: ~"var(--scheme-@{role})";
+      }
+    }
+  });
+}
+.pale(red rose, red);
+.pale(orange, orange);
+.pale(amber yellow, yellow);
+.pale(sky blue indigo, blue);
+.pale(violet pink, purple);
+
+.dark .bg-green-50.text-green-800:not([class*="dark:"]) {
+  color: var(--scheme-green);
+}
+
+.dark :is(.bg-purple-50, .bg-purple-100).text-gray-800:not([class*="dark:"]) {
+  color: var(--scheme-text);
+}
+
+.dark :is([class~="dark:bg-indigo-600/60"], [class~="dark:bg-indigo-700/60"]) {
+  background-color: color-mix(in srgb, var(--scheme-blue) 20%, var(--scheme-bg));
+}
+
+.dark [class~="dark:bg-yellow-700"] {
+  background-color: color-mix(in srgb, var(--scheme-yellow) 25%, var(--scheme-bg));
+}
+
+/* Faint green and accent tints. Neutral, for the same reason as above. */
+.dark
+  :is(
+    .bg-green-50,
+    .bg-green-100,
+    .bg-emerald-50,
+    .bg-cyan-100,
+    .bg-teal-50,
+    .bg-purple-50,
+    .bg-purple-100
+  ):not([class*="dark:bg-"]),
+[class~="bg-success/15"],
+[class~="bg-accent-success/10"],
+[class~="bg-green-500/15"],
+[class~="bg-green-500/20"],
+[class~="bg-green-500/30"],
+[class~="bg-accent-links/10"],
+[class~="bg-purple-400/10"],
+[class~="bg-purple-600/10"],
+[class~="bg-purple-600/20"],
+[class~="bg-purple-950/30"],
+[class~="bg-purple-950/40"],
+.dark [class~="dark:bg-purple-300/10"],
+.dark [class~="dark:bg-purple-400/10"],
+.dark [class~="dark:bg-purple-500/10"],
+.dark [class~="dark:bg-purple-500/20"],
+.dark [class~="dark:hover:bg-purple-500/20"]:hover {
+  background-color: var(--scheme-surface-2);
+}
+
+/* Links that would get darker on hover in dark */
+.dark [class~="dark:hover:text-primary-200"]:hover {
+  color: var(--scheme-text);
+}
+
+/* The menu of Kagi products, and keyboard shortcuts */
+:root:root {
+  & .app-menu-panel {
+    background-color: var(--scheme-surface-1);
+  }
+
+  & .app-menu-item--active.app-menu-item--active {
+    background-color: var(--scheme-surface-3);
+  }
+
+  & .app-menu-label--active.app-menu-label--active {
+    color: var(--scheme-accent);
+  }
+
+  & .kbd-key,
+  & .kbd-key-sm {
+    color: var(--scheme-text);
+    background-color: var(--scheme-surface-3);
+    border-color: var(--scheme-surface-4);
+    box-shadow: 0 1px var(--scheme-surface-4);
+  }
+}

@@ -1,0 +1,57 @@
+/* Kagi News: colors that aren't variables */
+.topics(@colors) {
+  each(@colors, .(@role, @key, @index) {
+    @n: (@index - 1);
+    & .topic-color-@{n} {
+      color: ~"var(--scheme-@{role})";
+    }
+  });
+}
+
+:root:root {
+  .topics(red blue green purple yellow aqua purple blue orange);
+
+  /* A darker yellow in light */
+  & .topic-color-4 {
+    color: var(--color-yellow-700);
+  }
+
+  & .category-tab.active {
+    border-bottom-color: var(--scheme-yellow);
+  }
+
+  & .timeline-dot,
+  & .timeline .step {
+    color: var(--scheme-bg);
+  }
+
+  & .timeline-date {
+    color: var(--scheme-text);
+  }
+
+  & .timeline-description {
+    color: var(--scheme-subtle);
+  }
+
+  & [class~="bg-[#CED8FB]"],
+  & [class~="bg-[#F1FAE8]"],
+  & [class~="bg-[#F3F6FE]"],
+  & [class~="bg-[#F9D9B8]"] {
+    background-color: var(--scheme-surface-2);
+  }
+
+  & [class~="border-[#B7B7BB]"],
+  & [class~="border-[#e6e6e8]"] {
+    border-color: var(--scheme-surface-4);
+  }
+
+  & [class~="text-[#18181a]"],
+  & [class~="text-[#454549]"] {
+    color: var(--scheme-text);
+  }
+
+  & [class~="text-[#183FDC]"],
+  & [class~="hover:text-[#183FDC]"]:hover {
+    color: var(--scheme-link);
+  }
+}

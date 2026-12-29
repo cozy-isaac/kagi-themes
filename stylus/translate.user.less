@@ -1,0 +1,1214 @@
+/* ==UserStyle==
+@name Kagi Translate Themes
+@namespace github.com/cozy-isaac/kagi-themes/translate
+@homepageURL https://github.com/cozy-isaac/kagi-themes
+@version 2026.12.28.1
+@updateURL https://github.com/cozy-isaac/kagi-themes/raw/main/stylus/translate.user.less
+@supportURL https://github.com/cozy-isaac/kagi-themes/issues
+@description Color schemes from Vim, terminals and Linux desktops, for Kagi Translate
+@author cozy-isaac
+@license MIT
+
+@preprocessor less
+@var select lightTheme "When Kagi is light" ["catppuccin_latte:Catppuccin Latte", "everforest_light_soft:Everforest Light Soft", "everforest_light_medium:Everforest Light Medium*", "everforest_light_hard:Everforest Light Hard", "gruvbox_light_soft:Gruvbox Light Soft", "gruvbox_light_medium:Gruvbox Light Medium", "gruvbox_light_hard:Gruvbox Light Hard", "kanagawa_lotus:Kanagawa Lotus", "nord_light:Nord Light", "rose_pine_dawn:Rosé Pine Dawn", "tokyo_night_day:Tokyo Night Day", "catppuccin_frappe:Catppuccin Frappé", "catppuccin_macchiato:Catppuccin Macchiato", "catppuccin_mocha:Catppuccin Mocha", "everforest_dark_soft:Everforest Dark Soft", "everforest_dark_medium:Everforest Dark Medium", "everforest_dark_hard:Everforest Dark Hard", "gruvbox_dark_soft:Gruvbox Dark Soft", "gruvbox_dark_medium:Gruvbox Dark Medium", "gruvbox_dark_hard:Gruvbox Dark Hard", "kanagawa_wave:Kanagawa Wave", "kanagawa_dragon:Kanagawa Dragon", "nord_dark:Nord Dark", "rose_pine_main:Rosé Pine Main", "rose_pine_moon:Rosé Pine Moon", "tokyo_night_night:Tokyo Night", "tokyo_night_storm:Tokyo Night Storm", "tokyo_night_moon:Tokyo Night Moon"]
+@var select darkTheme "When Kagi is dark" ["catppuccin_frappe:Catppuccin Frappé", "catppuccin_macchiato:Catppuccin Macchiato", "catppuccin_mocha:Catppuccin Mocha", "everforest_dark_soft:Everforest Dark Soft", "everforest_dark_medium:Everforest Dark Medium*", "everforest_dark_hard:Everforest Dark Hard", "gruvbox_dark_soft:Gruvbox Dark Soft", "gruvbox_dark_medium:Gruvbox Dark Medium", "gruvbox_dark_hard:Gruvbox Dark Hard", "kanagawa_wave:Kanagawa Wave", "kanagawa_dragon:Kanagawa Dragon", "nord_dark:Nord Dark", "rose_pine_main:Rosé Pine Main", "rose_pine_moon:Rosé Pine Moon", "tokyo_night_night:Tokyo Night", "tokyo_night_storm:Tokyo Night Storm", "tokyo_night_moon:Tokyo Night Moon", "catppuccin_latte:Catppuccin Latte", "everforest_light_soft:Everforest Light Soft", "everforest_light_medium:Everforest Light Medium", "everforest_light_hard:Everforest Light Hard", "gruvbox_light_soft:Gruvbox Light Soft", "gruvbox_light_medium:Gruvbox Light Medium", "gruvbox_light_hard:Gruvbox Light Hard", "kanagawa_lotus:Kanagawa Lotus", "nord_light:Nord Light", "rose_pine_dawn:Rosé Pine Dawn", "tokyo_night_day:Tokyo Night Day"]
+==/UserStyle== */
+
+/* Generated file: edit sites/ or schemes/ instead. */
+
+@schemes: {
+  @catppuccin_latte: {
+    --scheme-bg: #eff1f5;
+    --scheme-sidebar: #e6e9ef;
+    --scheme-surface-1: #e6e9ef;
+    --scheme-surface-2: #dce0e8;
+    --scheme-surface-3: #ccd0da;
+    --scheme-surface-4: #bcc0cc;
+    --scheme-faint: #9ca0b0;
+    --scheme-muted: #8c8fa1;
+    --scheme-subtle: #6c6f85;
+    --scheme-text: #4c4f69;
+    --scheme-accent: #8839ef;
+    --scheme-link: #1e66f5;
+    --scheme-visited: #8839ef;
+    --scheme-red: #d20f39;
+    --scheme-orange: #fe640b;
+    --scheme-yellow: #df8e1d;
+    --scheme-green: #40a02b;
+    --scheme-aqua: #179299;
+    --scheme-blue: #1e66f5;
+    --scheme-purple: #8839ef;
+  }
+  @catppuccin_frappe: {
+    --scheme-bg: #303446;
+    --scheme-sidebar: #292c3c;
+    --scheme-surface-1: #414559;
+    --scheme-surface-2: #51576d;
+    --scheme-surface-3: #51576d;
+    --scheme-surface-4: #626880;
+    --scheme-faint: #737994;
+    --scheme-muted: #838ba7;
+    --scheme-subtle: #a5adce;
+    --scheme-text: #c6d0f5;
+    --scheme-accent: #ca9ee6;
+    --scheme-link: #8caaee;
+    --scheme-visited: #ca9ee6;
+    --scheme-red: #e78284;
+    --scheme-orange: #ef9f76;
+    --scheme-yellow: #e5c890;
+    --scheme-green: #a6d189;
+    --scheme-aqua: #81c8be;
+    --scheme-blue: #8caaee;
+    --scheme-purple: #ca9ee6;
+  }
+  @catppuccin_macchiato: {
+    --scheme-bg: #24273a;
+    --scheme-sidebar: #1e2030;
+    --scheme-surface-1: #363a4f;
+    --scheme-surface-2: #494d64;
+    --scheme-surface-3: #494d64;
+    --scheme-surface-4: #5b6078;
+    --scheme-faint: #6e738d;
+    --scheme-muted: #8087a2;
+    --scheme-subtle: #a5adcb;
+    --scheme-text: #cad3f5;
+    --scheme-accent: #c6a0f6;
+    --scheme-link: #8aadf4;
+    --scheme-visited: #c6a0f6;
+    --scheme-red: #ed8796;
+    --scheme-orange: #f5a97f;
+    --scheme-yellow: #eed49f;
+    --scheme-green: #a6da95;
+    --scheme-aqua: #8bd5ca;
+    --scheme-blue: #8aadf4;
+    --scheme-purple: #c6a0f6;
+  }
+  @catppuccin_mocha: {
+    --scheme-bg: #1e1e2e;
+    --scheme-sidebar: #181825;
+    --scheme-surface-1: #313244;
+    --scheme-surface-2: #45475a;
+    --scheme-surface-3: #45475a;
+    --scheme-surface-4: #585b70;
+    --scheme-faint: #6c7086;
+    --scheme-muted: #7f849c;
+    --scheme-subtle: #a6adc8;
+    --scheme-text: #cdd6f4;
+    --scheme-accent: #cba6f7;
+    --scheme-link: #89b4fa;
+    --scheme-visited: #cba6f7;
+    --scheme-red: #f38ba8;
+    --scheme-orange: #fab387;
+    --scheme-yellow: #f9e2af;
+    --scheme-green: #a6e3a1;
+    --scheme-aqua: #94e2d5;
+    --scheme-blue: #89b4fa;
+    --scheme-purple: #cba6f7;
+  }
+  @everforest_light_soft: {
+    --scheme-bg: #f3ead3;
+    --scheme-sidebar: #e5dfc5;
+    --scheme-surface-1: #eae4ca;
+    --scheme-surface-2: #e5dfc5;
+    --scheme-surface-3: #ddd8be;
+    --scheme-surface-4: #d8d3ba;
+    --scheme-faint: #a6b0a0;
+    --scheme-muted: #939f91;
+    --scheme-subtle: #829181;
+    --scheme-text: #5c6a72;
+    --scheme-accent: #8da101;
+    --scheme-link: #8da101;
+    --scheme-visited: #df69ba;
+    --scheme-red: #f85552;
+    --scheme-orange: #f57d26;
+    --scheme-yellow: #dfa000;
+    --scheme-green: #8da101;
+    --scheme-aqua: #35a77c;
+    --scheme-blue: #3a94c5;
+    --scheme-purple: #df69ba;
+  }
+  @everforest_light_medium: {
+    --scheme-bg: #fdf6e3;
+    --scheme-sidebar: #efebd4;
+    --scheme-surface-1: #f4f0d9;
+    --scheme-surface-2: #efebd4;
+    --scheme-surface-3: #e6e2cc;
+    --scheme-surface-4: #e0dcc7;
+    --scheme-faint: #a6b0a0;
+    --scheme-muted: #939f91;
+    --scheme-subtle: #829181;
+    --scheme-text: #5c6a72;
+    --scheme-accent: #8da101;
+    --scheme-link: #8da101;
+    --scheme-visited: #df69ba;
+    --scheme-red: #f85552;
+    --scheme-orange: #f57d26;
+    --scheme-yellow: #dfa000;
+    --scheme-green: #8da101;
+    --scheme-aqua: #35a77c;
+    --scheme-blue: #3a94c5;
+    --scheme-purple: #df69ba;
+  }
+  @everforest_light_hard: {
+    --scheme-bg: #fffbef;
+    --scheme-sidebar: #f2efdf;
+    --scheme-surface-1: #f8f5e4;
+    --scheme-surface-2: #f2efdf;
+    --scheme-surface-3: #edeada;
+    --scheme-surface-4: #e8e5d5;
+    --scheme-faint: #a6b0a0;
+    --scheme-muted: #939f91;
+    --scheme-subtle: #829181;
+    --scheme-text: #5c6a72;
+    --scheme-accent: #8da101;
+    --scheme-link: #8da101;
+    --scheme-visited: #df69ba;
+    --scheme-red: #f85552;
+    --scheme-orange: #f57d26;
+    --scheme-yellow: #dfa000;
+    --scheme-green: #8da101;
+    --scheme-aqua: #35a77c;
+    --scheme-blue: #3a94c5;
+    --scheme-purple: #df69ba;
+  }
+  @everforest_dark_soft: {
+    --scheme-bg: #333c43;
+    --scheme-sidebar: #293136;
+    --scheme-surface-1: #3a464c;
+    --scheme-surface-2: #434f55;
+    --scheme-surface-3: #4d5960;
+    --scheme-surface-4: #555f66;
+    --scheme-faint: #7a8478;
+    --scheme-muted: #859289;
+    --scheme-subtle: #9da9a0;
+    --scheme-text: #d3c6aa;
+    --scheme-accent: #a7c080;
+    --scheme-link: #a7c080;
+    --scheme-visited: #d699b6;
+    --scheme-red: #e67e80;
+    --scheme-orange: #e69875;
+    --scheme-yellow: #dbbc7f;
+    --scheme-green: #a7c080;
+    --scheme-aqua: #83c092;
+    --scheme-blue: #7fbbb3;
+    --scheme-purple: #d699b6;
+  }
+  @everforest_dark_medium: {
+    --scheme-bg: #2d353b;
+    --scheme-sidebar: #232a2e;
+    --scheme-surface-1: #343f44;
+    --scheme-surface-2: #3d484d;
+    --scheme-surface-3: #475258;
+    --scheme-surface-4: #4f585e;
+    --scheme-faint: #7a8478;
+    --scheme-muted: #859289;
+    --scheme-subtle: #9da9a0;
+    --scheme-text: #d3c6aa;
+    --scheme-accent: #a7c080;
+    --scheme-link: #a7c080;
+    --scheme-visited: #d699b6;
+    --scheme-red: #e67e80;
+    --scheme-orange: #e69875;
+    --scheme-yellow: #dbbc7f;
+    --scheme-green: #a7c080;
+    --scheme-aqua: #83c092;
+    --scheme-blue: #7fbbb3;
+    --scheme-purple: #d699b6;
+  }
+  @everforest_dark_hard: {
+    --scheme-bg: #272e33;
+    --scheme-sidebar: #1e2326;
+    --scheme-surface-1: #2e383c;
+    --scheme-surface-2: #374145;
+    --scheme-surface-3: #414b50;
+    --scheme-surface-4: #495156;
+    --scheme-faint: #7a8478;
+    --scheme-muted: #859289;
+    --scheme-subtle: #9da9a0;
+    --scheme-text: #d3c6aa;
+    --scheme-accent: #a7c080;
+    --scheme-link: #a7c080;
+    --scheme-visited: #d699b6;
+    --scheme-red: #e67e80;
+    --scheme-orange: #e69875;
+    --scheme-yellow: #dbbc7f;
+    --scheme-green: #a7c080;
+    --scheme-aqua: #83c092;
+    --scheme-blue: #7fbbb3;
+    --scheme-purple: #d699b6;
+  }
+  @gruvbox_light_soft: {
+    --scheme-bg: #f2e5bc;
+    --scheme-sidebar: #ebdbb2;
+    --scheme-surface-1: #ebdbb2;
+    --scheme-surface-2: #d5c4a1;
+    --scheme-surface-3: #d5c4a1;
+    --scheme-surface-4: #bdae93;
+    --scheme-faint: #a89984;
+    --scheme-muted: #928374;
+    --scheme-subtle: #7c6f64;
+    --scheme-text: #3c3836;
+    --scheme-accent: #b57614;
+    --scheme-link: #076678;
+    --scheme-visited: #8f3f71;
+    --scheme-red: #9d0006;
+    --scheme-orange: #af3a03;
+    --scheme-yellow: #b57614;
+    --scheme-green: #79740e;
+    --scheme-aqua: #427b58;
+    --scheme-blue: #076678;
+    --scheme-purple: #8f3f71;
+  }
+  @gruvbox_light_medium: {
+    --scheme-bg: #fbf1c7;
+    --scheme-sidebar: #f2e5bc;
+    --scheme-surface-1: #f2e5bc;
+    --scheme-surface-2: #ebdbb2;
+    --scheme-surface-3: #d5c4a1;
+    --scheme-surface-4: #bdae93;
+    --scheme-faint: #a89984;
+    --scheme-muted: #928374;
+    --scheme-subtle: #7c6f64;
+    --scheme-text: #3c3836;
+    --scheme-accent: #b57614;
+    --scheme-link: #076678;
+    --scheme-visited: #8f3f71;
+    --scheme-red: #9d0006;
+    --scheme-orange: #af3a03;
+    --scheme-yellow: #b57614;
+    --scheme-green: #79740e;
+    --scheme-aqua: #427b58;
+    --scheme-blue: #076678;
+    --scheme-purple: #8f3f71;
+  }
+  @gruvbox_light_hard: {
+    --scheme-bg: #f9f5d7;
+    --scheme-sidebar: #f2e5bc;
+    --scheme-surface-1: #f2e5bc;
+    --scheme-surface-2: #ebdbb2;
+    --scheme-surface-3: #d5c4a1;
+    --scheme-surface-4: #bdae93;
+    --scheme-faint: #a89984;
+    --scheme-muted: #928374;
+    --scheme-subtle: #7c6f64;
+    --scheme-text: #3c3836;
+    --scheme-accent: #b57614;
+    --scheme-link: #076678;
+    --scheme-visited: #8f3f71;
+    --scheme-red: #9d0006;
+    --scheme-orange: #af3a03;
+    --scheme-yellow: #b57614;
+    --scheme-green: #79740e;
+    --scheme-aqua: #427b58;
+    --scheme-blue: #076678;
+    --scheme-purple: #8f3f71;
+  }
+  @gruvbox_dark_soft: {
+    --scheme-bg: #32302f;
+    --scheme-sidebar: #282828;
+    --scheme-surface-1: #3c3836;
+    --scheme-surface-2: #504945;
+    --scheme-surface-3: #504945;
+    --scheme-surface-4: #665c54;
+    --scheme-faint: #7c6f64;
+    --scheme-muted: #928374;
+    --scheme-subtle: #a89984;
+    --scheme-text: #ebdbb2;
+    --scheme-accent: #fabd2f;
+    --scheme-link: #83a598;
+    --scheme-visited: #d3869b;
+    --scheme-red: #fb4934;
+    --scheme-orange: #fe8019;
+    --scheme-yellow: #fabd2f;
+    --scheme-green: #b8bb26;
+    --scheme-aqua: #8ec07c;
+    --scheme-blue: #83a598;
+    --scheme-purple: #d3869b;
+  }
+  @gruvbox_dark_medium: {
+    --scheme-bg: #282828;
+    --scheme-sidebar: #1d2021;
+    --scheme-surface-1: #32302f;
+    --scheme-surface-2: #3c3836;
+    --scheme-surface-3: #504945;
+    --scheme-surface-4: #665c54;
+    --scheme-faint: #7c6f64;
+    --scheme-muted: #928374;
+    --scheme-subtle: #a89984;
+    --scheme-text: #ebdbb2;
+    --scheme-accent: #fabd2f;
+    --scheme-link: #83a598;
+    --scheme-visited: #d3869b;
+    --scheme-red: #fb4934;
+    --scheme-orange: #fe8019;
+    --scheme-yellow: #fabd2f;
+    --scheme-green: #b8bb26;
+    --scheme-aqua: #8ec07c;
+    --scheme-blue: #83a598;
+    --scheme-purple: #d3869b;
+  }
+  @gruvbox_dark_hard: {
+    --scheme-bg: #1d2021;
+    --scheme-sidebar: #282828;
+    --scheme-surface-1: #282828;
+    --scheme-surface-2: #3c3836;
+    --scheme-surface-3: #504945;
+    --scheme-surface-4: #665c54;
+    --scheme-faint: #7c6f64;
+    --scheme-muted: #928374;
+    --scheme-subtle: #a89984;
+    --scheme-text: #ebdbb2;
+    --scheme-accent: #fabd2f;
+    --scheme-link: #83a598;
+    --scheme-visited: #d3869b;
+    --scheme-red: #fb4934;
+    --scheme-orange: #fe8019;
+    --scheme-yellow: #fabd2f;
+    --scheme-green: #b8bb26;
+    --scheme-aqua: #8ec07c;
+    --scheme-blue: #83a598;
+    --scheme-purple: #d3869b;
+  }
+  @kanagawa_lotus: {
+    --scheme-bg: #f2ecbc;
+    --scheme-sidebar: #e5ddb0;
+    --scheme-surface-1: #e5ddb0;
+    --scheme-surface-2: #e5ddb0;
+    --scheme-surface-3: #dcd5ac;
+    --scheme-surface-4: #d5cea3;
+    --scheme-faint: #8a8980;
+    --scheme-muted: #8a8980;
+    --scheme-subtle: #716e61;
+    --scheme-text: #545464;
+    --scheme-accent: #4d699b;
+    --scheme-link: #4d699b;
+    --scheme-visited: #624c83;
+    --scheme-red: #c84053;
+    --scheme-orange: #cc6d00;
+    --scheme-yellow: #77713f;
+    --scheme-green: #6f894e;
+    --scheme-aqua: #597b75;
+    --scheme-blue: #4d699b;
+    --scheme-purple: #624c83;
+  }
+  @kanagawa_wave: {
+    --scheme-bg: #1f1f28;
+    --scheme-sidebar: #16161d;
+    --scheme-surface-1: #2a2a37;
+    --scheme-surface-2: #2a2a37;
+    --scheme-surface-3: #363646;
+    --scheme-surface-4: #54546d;
+    --scheme-faint: #727169;
+    --scheme-muted: #938aa9;
+    --scheme-subtle: #c8c093;
+    --scheme-text: #dcd7ba;
+    --scheme-accent: #7e9cd8;
+    --scheme-link: #7e9cd8;
+    --scheme-visited: #957fb8;
+    --scheme-red: #e46876;
+    --scheme-orange: #ffa066;
+    --scheme-yellow: #e6c384;
+    --scheme-green: #98bb6c;
+    --scheme-aqua: #68ad99;
+    --scheme-blue: #7e9cd8;
+    --scheme-purple: #957fb8;
+  }
+  @kanagawa_dragon: {
+    --scheme-bg: #181616;
+    --scheme-sidebar: #0d0c0c;
+    --scheme-surface-1: #282727;
+    --scheme-surface-2: #282727;
+    --scheme-surface-3: #393836;
+    --scheme-surface-4: #625e5a;
+    --scheme-faint: #737c73;
+    --scheme-muted: #7a8382;
+    --scheme-subtle: #a6a69c;
+    --scheme-text: #c5c9c5;
+    --scheme-accent: #8ba4b0;
+    --scheme-link: #8ba4b0;
+    --scheme-visited: #a292a3;
+    --scheme-red: #c4746e;
+    --scheme-orange: #b6927b;
+    --scheme-yellow: #c4b28a;
+    --scheme-green: #87a987;
+    --scheme-aqua: #8ea4a2;
+    --scheme-blue: #8ba4b0;
+    --scheme-purple: #a292a3;
+  }
+  @nord_light: {
+    --scheme-bg: #eceff4;
+    --scheme-sidebar: #e5e9f0;
+    --scheme-surface-1: #e5e9f0;
+    --scheme-surface-2: #e5e9f0;
+    --scheme-surface-3: #d8dee9;
+    --scheme-surface-4: #d8dee9;
+    --scheme-faint: #9ca6b8;
+    --scheme-muted: #616e88;
+    --scheme-subtle: #4c566a;
+    --scheme-text: #2e3440;
+    --scheme-accent: #5e81ac;
+    --scheme-link: #5e81ac;
+    --scheme-visited: #8c738c;
+    --scheme-red: #bc6069;
+    --scheme-orange: #a37063;
+    --scheme-yellow: #857962;
+    --scheme-green: #70816b;
+    --scheme-aqua: #648085;
+    --scheme-blue: #5e81ac;
+    --scheme-purple: #8c738c;
+  }
+  @nord_dark: {
+    --scheme-bg: #2e3440;
+    --scheme-sidebar: #3b4252;
+    --scheme-surface-1: #3b4252;
+    --scheme-surface-2: #434c5e;
+    --scheme-surface-3: #434c5e;
+    --scheme-surface-4: #4c566a;
+    --scheme-faint: #616e88;
+    --scheme-muted: #9ca6b8;
+    --scheme-subtle: #d8dee9;
+    --scheme-text: #eceff4;
+    --scheme-accent: #88c0d0;
+    --scheme-link: #88c0d0;
+    --scheme-visited: #b48ead;
+    --scheme-red: #bf616a;
+    --scheme-orange: #d08770;
+    --scheme-yellow: #ebcb8b;
+    --scheme-green: #a3be8c;
+    --scheme-aqua: #8fbcbb;
+    --scheme-blue: #81a1c1;
+    --scheme-purple: #b48ead;
+  }
+  @rose_pine_dawn: {
+    --scheme-bg: #faf4ed;
+    --scheme-sidebar: #fffaf3;
+    --scheme-surface-1: #f2e9e1;
+    --scheme-surface-2: #f2e9e1;
+    --scheme-surface-3: #dfdad9;
+    --scheme-surface-4: #cecacd;
+    --scheme-faint: #9893a5;
+    --scheme-muted: #9893a5;
+    --scheme-subtle: #797593;
+    --scheme-text: #575279;
+    --scheme-accent: #d7827e;
+    --scheme-link: #56949f;
+    --scheme-visited: #907aa9;
+    --scheme-red: #b4637a;
+    --scheme-orange: #d7827e;
+    --scheme-yellow: #ea9d34;
+    --scheme-green: #286983;
+    --scheme-aqua: #56949f;
+    --scheme-blue: #286983;
+    --scheme-purple: #907aa9;
+  }
+  @rose_pine_main: {
+    --scheme-bg: #191724;
+    --scheme-sidebar: #1f1d2e;
+    --scheme-surface-1: #26233a;
+    --scheme-surface-2: #26233a;
+    --scheme-surface-3: #403d52;
+    --scheme-surface-4: #524f67;
+    --scheme-faint: #6e6a86;
+    --scheme-muted: #6e6a86;
+    --scheme-subtle: #908caa;
+    --scheme-text: #e0def4;
+    --scheme-accent: #ebbcba;
+    --scheme-link: #9ccfd8;
+    --scheme-visited: #c4a7e7;
+    --scheme-red: #eb6f92;
+    --scheme-orange: #ebbcba;
+    --scheme-yellow: #f6c177;
+    --scheme-green: #31748f;
+    --scheme-aqua: #9ccfd8;
+    --scheme-blue: #9ccfd8;
+    --scheme-purple: #c4a7e7;
+  }
+  @rose_pine_moon: {
+    --scheme-bg: #232136;
+    --scheme-sidebar: #2a273f;
+    --scheme-surface-1: #393552;
+    --scheme-surface-2: #393552;
+    --scheme-surface-3: #44415a;
+    --scheme-surface-4: #56526e;
+    --scheme-faint: #6e6a86;
+    --scheme-muted: #6e6a86;
+    --scheme-subtle: #908caa;
+    --scheme-text: #e0def4;
+    --scheme-accent: #ea9a97;
+    --scheme-link: #9ccfd8;
+    --scheme-visited: #c4a7e7;
+    --scheme-red: #eb6f92;
+    --scheme-orange: #ea9a97;
+    --scheme-yellow: #f6c177;
+    --scheme-green: #3e8fb0;
+    --scheme-aqua: #9ccfd8;
+    --scheme-blue: #9ccfd8;
+    --scheme-purple: #c4a7e7;
+  }
+  @tokyo_night_day: {
+    --scheme-bg: #e1e2e7;
+    --scheme-sidebar: #d0d5e3;
+    --scheme-surface-1: #d0d5e3;
+    --scheme-surface-2: #d0d5e3;
+    --scheme-surface-3: #c4c8da;
+    --scheme-surface-4: #a8aecb;
+    --scheme-faint: #8990b3;
+    --scheme-muted: #68709a;
+    --scheme-subtle: #6172b0;
+    --scheme-text: #3760bf;
+    --scheme-accent: #2e7de9;
+    --scheme-link: #2e7de9;
+    --scheme-visited: #9854f1;
+    --scheme-red: #f52a65;
+    --scheme-orange: #b15c00;
+    --scheme-yellow: #8c6c3e;
+    --scheme-green: #587539;
+    --scheme-aqua: #387068;
+    --scheme-blue: #2e7de9;
+    --scheme-purple: #9854f1;
+  }
+  @tokyo_night_night: {
+    --scheme-bg: #1a1b26;
+    --scheme-sidebar: #16161e;
+    --scheme-surface-1: #292e42;
+    --scheme-surface-2: #292e42;
+    --scheme-surface-3: #3b4261;
+    --scheme-surface-4: #3b4261;
+    --scheme-faint: #545c7e;
+    --scheme-muted: #737aa2;
+    --scheme-subtle: #a9b1d6;
+    --scheme-text: #c0caf5;
+    --scheme-accent: #7aa2f7;
+    --scheme-link: #7aa2f7;
+    --scheme-visited: #bb9af7;
+    --scheme-red: #f7768e;
+    --scheme-orange: #ff9e64;
+    --scheme-yellow: #e0af68;
+    --scheme-green: #9ece6a;
+    --scheme-aqua: #73daca;
+    --scheme-blue: #7aa2f7;
+    --scheme-purple: #bb9af7;
+  }
+  @tokyo_night_storm: {
+    --scheme-bg: #24283b;
+    --scheme-sidebar: #1f2335;
+    --scheme-surface-1: #292e42;
+    --scheme-surface-2: #292e42;
+    --scheme-surface-3: #3b4261;
+    --scheme-surface-4: #3b4261;
+    --scheme-faint: #545c7e;
+    --scheme-muted: #737aa2;
+    --scheme-subtle: #a9b1d6;
+    --scheme-text: #c0caf5;
+    --scheme-accent: #7aa2f7;
+    --scheme-link: #7aa2f7;
+    --scheme-visited: #bb9af7;
+    --scheme-red: #f7768e;
+    --scheme-orange: #ff9e64;
+    --scheme-yellow: #e0af68;
+    --scheme-green: #9ece6a;
+    --scheme-aqua: #73daca;
+    --scheme-blue: #7aa2f7;
+    --scheme-purple: #bb9af7;
+  }
+  @tokyo_night_moon: {
+    --scheme-bg: #222436;
+    --scheme-sidebar: #1e2030;
+    --scheme-surface-1: #2f334d;
+    --scheme-surface-2: #2f334d;
+    --scheme-surface-3: #3b4261;
+    --scheme-surface-4: #3b4261;
+    --scheme-faint: #545c7e;
+    --scheme-muted: #737aa2;
+    --scheme-subtle: #828bb8;
+    --scheme-text: #c8d3f5;
+    --scheme-accent: #82aaff;
+    --scheme-link: #82aaff;
+    --scheme-visited: #c099ff;
+    --scheme-red: #ff757f;
+    --scheme-orange: #ff966c;
+    --scheme-yellow: #ffc777;
+    --scheme-green: #c3e88d;
+    --scheme-aqua: #4fd6be;
+    --scheme-blue: #82aaff;
+    --scheme-purple: #c099ff;
+  }
+}
+
+#scheme(@name) {
+  @colors: @schemes[@@name];
+  @colors();
+}
+
+@-moz-document regexp("https://translate\\.kagi\\.com(/.*|\\?.*|#.*)?") {
+:root {
+  #scheme(@lightTheme);
+}
+
+:root.dark {
+  #scheme(@darkTheme);
+}
+
+/* Color variables that Kagi News and Translate share. The doubled :root makes these win over
+   the sites' own themes. */
+.shades(@prefix, @roles) {
+  each(@roles, {
+    --color-@{prefix}-@{key}: ~"var(--scheme-@{value})";
+  });
+}
+
+/* Backgrounds, borders and text in one hue. Pale shades are backgrounds in light, dark shades are
+   backgrounds in dark. */
+.hue(@names, @role) {
+  each(@names, {
+    each(range(4, 9), .(@n) {
+      --color-@{value}-@{n}00: ~"var(--scheme-@{role})";
+    });
+    --color-@{value}-50: ~"color-mix(in srgb, var(--scheme-@{role}) 10%, var(--scheme-bg))";
+    --color-@{value}-100: ~"color-mix(in srgb, var(--scheme-@{role}) 15%, var(--scheme-bg))";
+    --color-@{value}-200: ~"color-mix(in srgb, var(--scheme-@{role}) 30%, var(--scheme-bg))";
+    --color-@{value}-300: ~"color-mix(in srgb, var(--scheme-@{role}) 55%, var(--scheme-bg))";
+    --color-@{value}-950: ~"var(--scheme-@{role})";
+  });
+}
+/* Dark shades are only text in light, so they get closer to the text color. */
+.hue-light(@names, @role) {
+  each(@names, {
+    --color-@{value}-600: ~"color-mix(in srgb, var(--scheme-@{role}) 75%, var(--scheme-text))";
+    --color-@{value}-700: ~"color-mix(in srgb, var(--scheme-@{role}) 60%, var(--scheme-text))";
+    --color-@{value}-800: ~"color-mix(in srgb, var(--scheme-@{role}) 60%, var(--scheme-text))";
+    --color-@{value}-900: ~"color-mix(in srgb, var(--scheme-@{role}) 60%, var(--scheme-text))";
+    --color-@{value}-950: ~"color-mix(in srgb, var(--scheme-@{role}) 60%, var(--scheme-text))";
+  });
+}
+.hue-dark(@names, @role) {
+  each(@names, {
+    --color-@{value}-50: ~"var(--scheme-@{role})";
+    --color-@{value}-100: ~"var(--scheme-@{role})";
+    --color-@{value}-200: ~"var(--scheme-@{role})";
+    --color-@{value}-300: ~"var(--scheme-@{role})";
+    --color-@{value}-800: ~"color-mix(in srgb, var(--scheme-@{role}) 35%, var(--scheme-bg))";
+    --color-@{value}-900: ~"color-mix(in srgb, var(--scheme-@{role}) 25%, var(--scheme-bg))";
+    --color-@{value}-950: ~"color-mix(in srgb, var(--scheme-@{role}) 15%, var(--scheme-bg))";
+  });
+}
+
+/* Greens and the accent color keep neutral backgrounds, because green on green looks washed out. */
+@neutral-light: {
+  50: surface-1;
+  100: surface-2;
+  200: surface-3;
+  300: surface-4;
+};
+@neutral-dark: {
+  800: surface-3;
+  900: surface-2;
+  950: surface-1;
+};
+
+:root:root {
+  .shades(primary, {
+    25: surface-1; 50: surface-1; 70: surface-2; 100: surface-3; 200: surface-4; 300: faint; 500: muted; 600: subtle; 700: text; 800: text; 850: text; 900: text; 950: text;
+  });
+  --color-primary: var(--scheme-text);
+  each(primary graphite gray zinc slate, {
+    --color-@{value}-400: ~"color-mix(in srgb, var(--scheme-muted), var(--scheme-subtle))";
+  });
+
+  /* Surfaces */
+  --color-app-bg: var(--scheme-bg);
+  --color-modal-bg: var(--scheme-surface-1);
+  --color-input-bg: var(--scheme-surface-1);
+  --color-tooltip-bg: var(--scheme-surface-4);
+  --color-dark-bg: var(--scheme-bg);
+  --color-dark-text: var(--scheme-text);
+  --color-general-hover-states: color-mix(in srgb, var(--scheme-text) 10%, transparent);
+
+  /* Accents */
+  --color-accent-links: var(--scheme-link);
+  --color-accent-purple: var(--scheme-accent);
+  --color-on-accent: var(--scheme-bg);
+  --color-header: var(--scheme-accent);
+  --color-focus: var(--scheme-accent);
+  --color-focus-ring: var(--scheme-accent);
+  --color-focus-offset: var(--scheme-bg);
+  --highlight-color: color-mix(in srgb, var(--scheme-yellow) 35%, transparent);
+  --selection-color: color-mix(in srgb, var(--scheme-accent) 35%, transparent);
+
+  /* Status colors */
+  --color-yellow: var(--scheme-yellow);
+  --color-blue: var(--scheme-blue);
+  --color-info: var(--scheme-blue);
+  --color-info-soft: var(--scheme-blue);
+  --color-accent-info: var(--scheme-blue);
+  --color-accent-info-surface: var(--scheme-surface-2);
+  --color-warning: var(--scheme-orange);
+  --color-accent-warning: var(--scheme-orange);
+  --color-danger: var(--scheme-red);
+  --color-accent-alert: var(--scheme-red);
+  --color-success: var(--scheme-green);
+  --color-accent-success: var(--scheme-green);
+
+  /* Fixed colors */
+  .hue(red rose, red);
+  .hue(orange, orange);
+  .hue(amber yellow, yellow);
+  .hue(green emerald, green);
+  .hue(teal cyan, aqua);
+  .hue(sky blue indigo, blue);
+  .hue(violet pink, purple);
+  .hue(purple, accent);
+
+  /* Loading placeholders */
+  --skeleton-start: var(--scheme-surface-2);
+  --skeleton-middle: var(--scheme-surface-3);
+  --skeleton-end: var(--scheme-surface-1);
+}
+
+:root:root:not(.dark) {
+  --color-on-yellow: color-mix(in srgb, var(--scheme-text) 20%, black);
+  --color-white: var(--scheme-bg);
+  --color-black: var(--scheme-text);
+  each(graphite gray zinc slate, {
+    .shades(@value, {
+      25: surface-1; 50: surface-1; 70: surface-2; 100: surface-2; 200: surface-3; 300: surface-4; 500: muted; 600: subtle; 700: text; 800: text; 850: text; 900: text; 950: text;
+      1000: text;
+    });
+  });
+  .hue-light(red rose, red);
+  .hue-light(orange, orange);
+  .hue-light(amber yellow, yellow);
+  .hue-light(green emerald, green);
+  .hue-light(teal cyan, aqua);
+  .hue-light(sky blue indigo, blue);
+  .hue-light(violet pink, purple);
+  .hue-light(purple, accent);
+  --color-purple-600: var(--scheme-accent); /* also button colors */
+  --color-purple-700: var(--scheme-accent);
+  each(green emerald teal cyan purple, {
+    .shades(@value, @neutral-light);
+  });
+}
+
+:root:root.dark {
+  --color-on-yellow: var(--scheme-bg);
+  --color-white: var(--scheme-text);
+  each(graphite gray zinc slate, {
+    .shades(@value, {
+      25: text; 50: text; 70: text; 100: text; 200: text; 300: subtle; 400: muted; 500: faint;
+      600: surface-4; 700: surface-3; 800: surface-2; 850: surface-2; 900: surface-1; 950: bg;
+      1000: sidebar;
+    });
+  });
+  .hue-dark(red rose, red);
+  .hue-dark(orange, orange);
+  .hue-dark(amber yellow, yellow);
+  .hue-dark(green emerald, green);
+  .hue-dark(teal cyan, aqua);
+  .hue-dark(sky blue indigo, blue);
+  .hue-dark(violet pink, purple);
+  .hue-dark(purple, accent);
+  each(green emerald teal cyan purple, {
+    .shades(@value, @neutral-dark);
+  });
+}
+
+/* Text on filled buttons and badges */
+.fill(@names) {
+  each(@names, {
+    each(400 500 600 700, .(@shade) {
+      .bg-@{value}-@{shade}.text-white,
+      .bg-@{value}-@{shade}\/85.text-white,
+      .bg-@{value}-@{shade}\/90.text-white {
+        color: var(--scheme-bg);
+      }
+    });
+  });
+}
+.fill(purple red orange amber yellow green emerald blue indigo cyan sky teal violet pink rose);
+
+/* Buttons that turn dark on hover */
+.dark .text-white[class*="dark:hover:bg-"][class*="-800"]:hover {
+  color: var(--scheme-text);
+}
+
+.text-white:is(
+  .bg-accent-links,
+  .bg-accent-purple,
+  .bg-accent-alert,
+  .bg-accent-success,
+  .bg-success,
+  .bg-accent-info,
+  .bg-header,
+  [class~="bg-[var(--color-header)]"]
+) {
+  color: var(--scheme-bg);
+}
+
+:is(.text-black, .text-graphite-1000):is(.bg-yellow, .bg-yellow-400, .bg-amber-400, .bg-amber-500),
+.bg-amber-400.text-amber-900 {
+  color: var(--color-on-yellow);
+}
+
+.bg-tooltip-bg,
+.bg-tooltip-bg :not(svg *) {
+  color: var(--scheme-text);
+}
+
+/* Pale boxes that stay light in Kagi's dark theme */
+.pale(@names, @role) {
+  each(@names, {
+    .dark :is(.bg-@{value}-50, .bg-@{value}-100):not([class*="dark:bg-"]) {
+      background-color: ~"color-mix(in srgb, var(--scheme-@{role}) 15%, var(--scheme-bg))";
+
+      &:is(.text-@{value}-800, .text-@{value}-900) {
+        color: ~"var(--scheme-@{role})";
+      }
+    }
+  });
+}
+.pale(red rose, red);
+.pale(orange, orange);
+.pale(amber yellow, yellow);
+.pale(sky blue indigo, blue);
+.pale(violet pink, purple);
+
+.dark .bg-green-50.text-green-800:not([class*="dark:"]) {
+  color: var(--scheme-green);
+}
+
+.dark :is(.bg-purple-50, .bg-purple-100).text-gray-800:not([class*="dark:"]) {
+  color: var(--scheme-text);
+}
+
+.dark :is([class~="dark:bg-indigo-600/60"], [class~="dark:bg-indigo-700/60"]) {
+  background-color: color-mix(in srgb, var(--scheme-blue) 20%, var(--scheme-bg));
+}
+
+.dark [class~="dark:bg-yellow-700"] {
+  background-color: color-mix(in srgb, var(--scheme-yellow) 25%, var(--scheme-bg));
+}
+
+/* Faint green and accent tints. Neutral, for the same reason as above. */
+.dark
+  :is(
+    .bg-green-50,
+    .bg-green-100,
+    .bg-emerald-50,
+    .bg-cyan-100,
+    .bg-teal-50,
+    .bg-purple-50,
+    .bg-purple-100
+  ):not([class*="dark:bg-"]),
+[class~="bg-success/15"],
+[class~="bg-accent-success/10"],
+[class~="bg-green-500/15"],
+[class~="bg-green-500/20"],
+[class~="bg-green-500/30"],
+[class~="bg-accent-links/10"],
+[class~="bg-purple-400/10"],
+[class~="bg-purple-600/10"],
+[class~="bg-purple-600/20"],
+[class~="bg-purple-950/30"],
+[class~="bg-purple-950/40"],
+.dark [class~="dark:bg-purple-300/10"],
+.dark [class~="dark:bg-purple-400/10"],
+.dark [class~="dark:bg-purple-500/10"],
+.dark [class~="dark:bg-purple-500/20"],
+.dark [class~="dark:hover:bg-purple-500/20"]:hover {
+  background-color: var(--scheme-surface-2);
+}
+
+/* Links that would get darker on hover in dark */
+.dark [class~="dark:hover:text-primary-200"]:hover {
+  color: var(--scheme-text);
+}
+
+/* The menu of Kagi products, and keyboard shortcuts */
+:root:root {
+  & .app-menu-panel {
+    background-color: var(--scheme-surface-1);
+  }
+
+  & .app-menu-item--active.app-menu-item--active {
+    background-color: var(--scheme-surface-3);
+  }
+
+  & .app-menu-label--active.app-menu-label--active {
+    color: var(--scheme-accent);
+  }
+
+  & .kbd-key,
+  & .kbd-key-sm {
+    color: var(--scheme-text);
+    background-color: var(--scheme-surface-3);
+    border-color: var(--scheme-surface-4);
+    box-shadow: 0 1px var(--scheme-surface-4);
+  }
+}
+
+/* Kagi Translate: colors that aren't variables */
+:root:root {
+  background-color: var(--scheme-bg);
+
+  & body {
+    background-color: var(--scheme-bg);
+  }
+
+  &.dark [class~="dark:bg-[#232325]"] {
+    background-color: var(--scheme-bg);
+  }
+
+  /* The reading level slider */
+  & input[type="range"][class*="--slider-position"] {
+    background-image: linear-gradient(
+      to right,
+      var(--scheme-accent) ~"calc(var(--slider-position) / 6 * 100%)",
+      var(--scheme-surface-4) 0
+    );
+  }
+
+  /* Pale purple marks selected and hovered items. It becomes neutral so accent text stays readable. */
+  & [class~="bg-[#C9C1FF4D]"],
+  & [class~="bg-[rgba(201,193,255,0.2)]"],
+  & [class~="bg-[rgba(201,193,255,0.3)]"],
+  & [class~="bg-[rgba(201,193,255,0.15)]"],
+  &.dark [class~="dark:bg-[#C9C1FF33]"],
+  &.dark [class~="dark:bg-[rgba(201,193,255,0.1)]"] {
+    background-color: var(--scheme-surface-3);
+  }
+
+  & [class~="bg-[rgba(201,193,255,0.08)]"],
+  &.dark [class~="dark:bg-[rgba(201,193,255,0.05)]"],
+  & [class~="hover:bg-[#6C5EDC10]"]:hover,
+  & [class~="hover:bg-[#C9C1FF4D]"]:hover {
+    background-color: var(--scheme-surface-2);
+  }
+
+  & [class~="hover:bg-[#C9C1FF80]"]:hover,
+  & [class~="hover:bg-[rgba(201,193,255,0.4)]"]:hover,
+  &.dark [class~="dark:hover:bg-[#C9C1FF40]"]:hover {
+    background-color: var(--scheme-surface-3);
+  }
+
+  & [class~="bg-[#7A6AF4]"],
+  & [class~="hover:bg-[#5E50C0]"]:hover {
+    background-color: var(--scheme-accent);
+  }
+
+  /* Other backgrounds */
+  & [class~="bg-[#F9FBF4]"],
+  & [class~="bg-[#fcfcfd]"],
+  &.dark [class~="dark:bg-[#2A2A2C]"] {
+    background-color: var(--scheme-surface-1);
+  }
+
+  & [class~="bg-[rgba(63,134,17,0.15)]"],
+  & [class~="bg-[rgba(63,134,17,0.2)]"],
+  &.dark [class~="dark:bg-[#2F2F31]"],
+  &.dark [class~="dark:bg-[#333]"],
+  &.dark [class~="dark:bg-[#202b38]"] {
+    background-color: var(--scheme-surface-2);
+  }
+
+  & [class~="bg-[#FFF5F5]"],
+  &.dark [class~="dark:bg-[#3A2A2C]"] {
+    background-color: color-mix(in srgb, var(--scheme-red) 15%, var(--scheme-bg));
+  }
+
+  & [class~="bg-[#FFB319]"],
+  & [class~="bg-[#ffb319]"],
+  & [class~="hover:bg-[#F9A800]"]:hover {
+    background-color: var(--scheme-yellow);
+  }
+
+  & :is([class~="bg-[#FFB319]"], [class~="bg-[#ffb319]"]),
+  & :is([class~="bg-[#FFB319]"], [class~="bg-[#ffb319]"]) .text-graphite-1000 {
+    color: var(--color-on-yellow);
+  }
+
+  /* Text */
+  & [class~="text-[#18181a]"],
+  & [class~="text-[#454549]"] {
+    color: var(--scheme-text);
+  }
+
+  & [class~="text-[#707077]"] {
+    color: var(--scheme-subtle);
+  }
+
+  & [class~="text-[#2BD24C]"] {
+    color: var(--scheme-green);
+  }
+
+  & [class~="text-[#4a67c7]"],
+  & [class~="text-[#5E7BDC]"] {
+    color: var(--scheme-blue);
+  }
+
+  & [class~="text-[#8A38F5]"] {
+    color: var(--scheme-purple);
+  }
+
+  & [class~="text-[#FF3E4C]"] {
+    color: var(--scheme-red);
+  }
+
+  & [class~="text-[#FFB319]"],
+  & [class~="text-[#c3870e]"] {
+    color: var(--scheme-yellow);
+  }
+
+  & [class~="text-[#a64700]"] {
+    color: var(--scheme-orange);
+  }
+
+  /* Borders */
+  & [class~="border-[#B7B7BB]"],
+  & [class~="border-[#e6e6e8]"] {
+    border-color: var(--scheme-surface-4);
+  }
+
+  & [class~="border-[#7A6AF4]"],
+  & [class~="hover:border-[#5E50C0]"]:hover {
+    border-color: var(--scheme-accent);
+  }
+
+  & [class~="border-[#FF3E4C]"] {
+    border-color: var(--scheme-red);
+  }
+
+  & [class~="border-[#4a67c7]"] {
+    border-color: var(--scheme-blue);
+  }
+
+  & [class~="border-[#a64700]"] {
+    border-color: var(--scheme-orange);
+  }
+
+  /* Loading text */
+  & .shimmer {
+    background-image: linear-gradient(
+      90deg,
+      var(--scheme-surface-2) 25%,
+      var(--scheme-surface-3) 50%,
+      var(--scheme-surface-2) 75%
+    );
+  }
+
+  & .skeleton-text,
+  & .shimmer-bar {
+    background-image: linear-gradient(
+      90deg,
+      var(--scheme-surface-3) 0%,
+      var(--scheme-surface-4) 50%,
+      var(--scheme-surface-3) 100%
+    );
+  }
+
+  /* Proofread: normal text on red and green highlights. Paler ones are still being checked. */
+  & [class~="bg-green-200"][class~="dark:bg-green-600"] {
+    background-color: color-mix(in srgb, var(--scheme-green) 28%, var(--scheme-bg));
+  }
+
+  & [class~="bg-red-200"][class~="dark:bg-red-600"] {
+    background-color: color-mix(in srgb, var(--scheme-red) 28%, var(--scheme-bg));
+  }
+
+  & .proofread-pending.bg-green-100 {
+    background-color: color-mix(in srgb, var(--scheme-green) 14%, var(--scheme-bg));
+  }
+
+  & .proofread-pending.bg-red-100 {
+    background-color: color-mix(in srgb, var(--scheme-red) 14%, var(--scheme-bg));
+  }
+
+  /* Dictionary: the speaker button fills with green on hover and while it plays */
+  & .pronunciation-pill {
+    background-color: var(--scheme-surface-2);
+
+    &:hover button svg,
+    & .bg-success svg {
+      color: var(--scheme-bg);
+    }
+  }
+
+  /* Text to speech */
+  & .speech-content {
+    color: var(--scheme-text);
+    background-color: var(--scheme-surface-2);
+    border-color: var(--scheme-surface-4);
+  }
+
+  & .speech-tail {
+    border-top-color: var(--scheme-surface-2);
+
+    &::before {
+      border-top-color: var(--scheme-surface-4);
+    }
+  }
+
+  /* Selected words */
+  & .insight-underline:is(.insight-hovered, .insight-selected),
+  & .insight-underline:is(.insight-hovered, .insight-selected) .word-insight {
+    color: var(--scheme-accent);
+  }
+
+  /* Side-by-side comparison of a document */
+  & .diff-grid,
+  & .diff-header,
+  & .diff-header-left,
+  & .diff-cell,
+  & .diff-cell-left {
+    border-color: var(--scheme-surface-3);
+  }
+
+  & .diff-header {
+    background: var(--scheme-surface-1);
+  }
+
+  & .diff-cell-left,
+  & .diff-cell-right {
+    color: var(--scheme-text);
+  }
+
+  & .diff-removed-block {
+    background: color-mix(in srgb, var(--scheme-red) 12%, var(--scheme-bg));
+    border-left-color: var(--scheme-red);
+  }
+
+  & .diff-added-block {
+    background: var(--scheme-surface-1);
+    border-left-color: var(--scheme-green);
+  }
+
+  & .diff-cell .diff-del {
+    color: var(--scheme-red);
+    background: color-mix(in srgb, var(--scheme-red) 20%, var(--scheme-bg));
+  }
+
+  & .diff-cell .diff-ins {
+    color: var(--scheme-green);
+    background: var(--scheme-surface-3);
+  }
+
+  & .document-review-content {
+    & blockquote {
+      color: var(--scheme-subtle);
+      border-left-color: var(--scheme-surface-4);
+    }
+
+    & :is(code, pre, th) {
+      background: var(--scheme-surface-2);
+    }
+
+    & :is(th, td, hr) {
+      border-color: var(--scheme-surface-4);
+    }
+
+    & a {
+      color: var(--scheme-link);
+    }
+  }
+}
+}

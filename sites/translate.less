@@ -1,0 +1,264 @@
+/* Kagi Translate: colors that aren't variables */
+:root:root {
+  background-color: var(--scheme-bg);
+
+  & body {
+    background-color: var(--scheme-bg);
+  }
+
+  &.dark [class~="dark:bg-[#232325]"] {
+    background-color: var(--scheme-bg);
+  }
+
+  /* The reading level slider */
+  & input[type="range"][class*="--slider-position"] {
+    background-image: linear-gradient(
+      to right,
+      var(--scheme-accent) ~"calc(var(--slider-position) / 6 * 100%)",
+      var(--scheme-surface-4) 0
+    );
+  }
+
+  /* Pale purple marks selected and hovered items. It becomes neutral so accent text stays readable. */
+  & [class~="bg-[#C9C1FF4D]"],
+  & [class~="bg-[rgba(201,193,255,0.2)]"],
+  & [class~="bg-[rgba(201,193,255,0.3)]"],
+  & [class~="bg-[rgba(201,193,255,0.15)]"],
+  &.dark [class~="dark:bg-[#C9C1FF33]"],
+  &.dark [class~="dark:bg-[rgba(201,193,255,0.1)]"] {
+    background-color: var(--scheme-surface-3);
+  }
+
+  & [class~="bg-[rgba(201,193,255,0.08)]"],
+  &.dark [class~="dark:bg-[rgba(201,193,255,0.05)]"],
+  & [class~="hover:bg-[#6C5EDC10]"]:hover,
+  & [class~="hover:bg-[#C9C1FF4D]"]:hover {
+    background-color: var(--scheme-surface-2);
+  }
+
+  & [class~="hover:bg-[#C9C1FF80]"]:hover,
+  & [class~="hover:bg-[rgba(201,193,255,0.4)]"]:hover,
+  &.dark [class~="dark:hover:bg-[#C9C1FF40]"]:hover {
+    background-color: var(--scheme-surface-3);
+  }
+
+  & [class~="bg-[#7A6AF4]"],
+  & [class~="hover:bg-[#5E50C0]"]:hover {
+    background-color: var(--scheme-accent);
+  }
+
+  /* Other backgrounds */
+  & [class~="bg-[#F9FBF4]"],
+  & [class~="bg-[#fcfcfd]"],
+  &.dark [class~="dark:bg-[#2A2A2C]"] {
+    background-color: var(--scheme-surface-1);
+  }
+
+  & [class~="bg-[rgba(63,134,17,0.15)]"],
+  & [class~="bg-[rgba(63,134,17,0.2)]"],
+  &.dark [class~="dark:bg-[#2F2F31]"],
+  &.dark [class~="dark:bg-[#333]"],
+  &.dark [class~="dark:bg-[#202b38]"] {
+    background-color: var(--scheme-surface-2);
+  }
+
+  & [class~="bg-[#FFF5F5]"],
+  &.dark [class~="dark:bg-[#3A2A2C]"] {
+    background-color: color-mix(in srgb, var(--scheme-red) 15%, var(--scheme-bg));
+  }
+
+  & [class~="bg-[#FFB319]"],
+  & [class~="bg-[#ffb319]"],
+  & [class~="hover:bg-[#F9A800]"]:hover {
+    background-color: var(--scheme-yellow);
+  }
+
+  & :is([class~="bg-[#FFB319]"], [class~="bg-[#ffb319]"]),
+  & :is([class~="bg-[#FFB319]"], [class~="bg-[#ffb319]"]) .text-graphite-1000 {
+    color: var(--color-on-yellow);
+  }
+
+  /* Text */
+  & [class~="text-[#18181a]"],
+  & [class~="text-[#454549]"] {
+    color: var(--scheme-text);
+  }
+
+  & [class~="text-[#707077]"] {
+    color: var(--scheme-subtle);
+  }
+
+  & [class~="text-[#2BD24C]"] {
+    color: var(--scheme-green);
+  }
+
+  & [class~="text-[#4a67c7]"],
+  & [class~="text-[#5E7BDC]"] {
+    color: var(--scheme-blue);
+  }
+
+  & [class~="text-[#8A38F5]"] {
+    color: var(--scheme-purple);
+  }
+
+  & [class~="text-[#FF3E4C]"] {
+    color: var(--scheme-red);
+  }
+
+  & [class~="text-[#FFB319]"],
+  & [class~="text-[#c3870e]"] {
+    color: var(--scheme-yellow);
+  }
+
+  & [class~="text-[#a64700]"] {
+    color: var(--scheme-orange);
+  }
+
+  /* Borders */
+  & [class~="border-[#B7B7BB]"],
+  & [class~="border-[#e6e6e8]"] {
+    border-color: var(--scheme-surface-4);
+  }
+
+  & [class~="border-[#7A6AF4]"],
+  & [class~="hover:border-[#5E50C0]"]:hover {
+    border-color: var(--scheme-accent);
+  }
+
+  & [class~="border-[#FF3E4C]"] {
+    border-color: var(--scheme-red);
+  }
+
+  & [class~="border-[#4a67c7]"] {
+    border-color: var(--scheme-blue);
+  }
+
+  & [class~="border-[#a64700]"] {
+    border-color: var(--scheme-orange);
+  }
+
+  /* Loading text */
+  & .shimmer {
+    background-image: linear-gradient(
+      90deg,
+      var(--scheme-surface-2) 25%,
+      var(--scheme-surface-3) 50%,
+      var(--scheme-surface-2) 75%
+    );
+  }
+
+  & .skeleton-text,
+  & .shimmer-bar {
+    background-image: linear-gradient(
+      90deg,
+      var(--scheme-surface-3) 0%,
+      var(--scheme-surface-4) 50%,
+      var(--scheme-surface-3) 100%
+    );
+  }
+
+  /* Proofread: normal text on red and green highlights. Paler ones are still being checked. */
+  & [class~="bg-green-200"][class~="dark:bg-green-600"] {
+    background-color: color-mix(in srgb, var(--scheme-green) 28%, var(--scheme-bg));
+  }
+
+  & [class~="bg-red-200"][class~="dark:bg-red-600"] {
+    background-color: color-mix(in srgb, var(--scheme-red) 28%, var(--scheme-bg));
+  }
+
+  & .proofread-pending.bg-green-100 {
+    background-color: color-mix(in srgb, var(--scheme-green) 14%, var(--scheme-bg));
+  }
+
+  & .proofread-pending.bg-red-100 {
+    background-color: color-mix(in srgb, var(--scheme-red) 14%, var(--scheme-bg));
+  }
+
+  /* Dictionary: the speaker button fills with green on hover and while it plays */
+  & .pronunciation-pill {
+    background-color: var(--scheme-surface-2);
+
+    &:hover button svg,
+    & .bg-success svg {
+      color: var(--scheme-bg);
+    }
+  }
+
+  /* Text to speech */
+  & .speech-content {
+    color: var(--scheme-text);
+    background-color: var(--scheme-surface-2);
+    border-color: var(--scheme-surface-4);
+  }
+
+  & .speech-tail {
+    border-top-color: var(--scheme-surface-2);
+
+    &::before {
+      border-top-color: var(--scheme-surface-4);
+    }
+  }
+
+  /* Selected words */
+  & .insight-underline:is(.insight-hovered, .insight-selected),
+  & .insight-underline:is(.insight-hovered, .insight-selected) .word-insight {
+    color: var(--scheme-accent);
+  }
+
+  /* Side-by-side comparison of a document */
+  & .diff-grid,
+  & .diff-header,
+  & .diff-header-left,
+  & .diff-cell,
+  & .diff-cell-left {
+    border-color: var(--scheme-surface-3);
+  }
+
+  & .diff-header {
+    background: var(--scheme-surface-1);
+  }
+
+  & .diff-cell-left,
+  & .diff-cell-right {
+    color: var(--scheme-text);
+  }
+
+  & .diff-removed-block {
+    background: color-mix(in srgb, var(--scheme-red) 12%, var(--scheme-bg));
+    border-left-color: var(--scheme-red);
+  }
+
+  & .diff-added-block {
+    background: var(--scheme-surface-1);
+    border-left-color: var(--scheme-green);
+  }
+
+  & .diff-cell .diff-del {
+    color: var(--scheme-red);
+    background: color-mix(in srgb, var(--scheme-red) 20%, var(--scheme-bg));
+  }
+
+  & .diff-cell .diff-ins {
+    color: var(--scheme-green);
+    background: var(--scheme-surface-3);
+  }
+
+  & .document-review-content {
+    & blockquote {
+      color: var(--scheme-subtle);
+      border-left-color: var(--scheme-surface-4);
+    }
+
+    & :is(code, pre, th) {
+      background: var(--scheme-surface-2);
+    }
+
+    & :is(th, td, hr) {
+      border-color: var(--scheme-surface-4);
+    }
+
+    & a {
+      color: var(--scheme-link);
+    }
+  }
+}
